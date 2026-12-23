@@ -1,0 +1,21 @@
+body.archive-page{background:#092591}
+#contact{isolation:isolate;position:relative;min-height:100svh;padding:2.2vw 6vw 3vw;color:#fffbea;background:radial-gradient(ellipse at 44% 40%,#0e51f5 0,#0737bf 48%,#051858 100%)}
+#contact:before{content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;opacity:.48;mix-blend-mode:screen;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 175 175' width='175' height='175' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='2' intercept='-0.93'/%3E%3CfeFuncG type='linear' slope='2' intercept='-0.93'/%3E%3CfeFuncB type='linear' slope='2' intercept='-0.93'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#contact .redhead{margin:0;border:none;padding:0;letter-spacing:.09em}
+main #contact h2{font:400 16px var(--site-title)}
+#contact h1{display:flex;align-items:center;justify-content:center;gap:1vw;font:italic 400 11.4vw/1 Didot,"Bodoni 72",Baskerville,serif;letter-spacing:-.065em;margin:1vw auto 2vw}
+#contact h1 img{width:21%;display:block}
+.note-switch{border-block:1px solid #ecebff96;justify-content:center;gap:7vw;margin-bottom:4vw}
+.note-switch button{color:#f2efe6;font-size:clamp(14px,1.34vw,24px);letter-spacing:.06em;min-height:56px;position:relative}
+.note-switch button[aria-pressed=true]{border:0}
+.note-switch [aria-pressed=true]:after{content:'';position:absolute;inset:9% -13%;border:2px solid #ff613a;border-radius:50%;transform:rotate(-6deg)}
+#contact .pinned{gap:6vw}
+#contact .posterlink{background:#fffbe9;padding:5px;transform:rotate(-3deg);box-shadow:3px 5px 0 #05124277;transition:transform .3s}
+.pinned article:nth-child(2) .posterlink{transform:rotate(3deg)!important}
+#contact .pinned .posterlink:hover{transform:rotate(0deg)!important}
+.pinned h3{font:500 clamp(24px,2.2vw,40px)/1.44 "Songti SC",serif}
+#contact .pinned p,#contact .reels small,.redend a,.redend small{color:#f0f1ff}
+.redend{border-color:#ffffff66;margin-top:4vw;padding-top:16px}
+#contact .watch a{color:#fffbe9}
+#contact .to-start{margin-left:auto}
+@media(max-width:760px){#contact{padding:26px 5vw}#contact h1{margin:8vw 0}#contact .redhead a,main #contact h2{font-size:13px}.note-switch{gap:0;justify-content:space-between;margin-bottom:34px}.note-switch button{font-size:3.25vw;min-height:44px;letter-spacing:0}.note-switch [aria-pressed=true]:after{inset:14% -7%}#contact .pinned{gap:38px}.pinned h3{font-size:19px}.pinned article{align-items:center}.redend{margin-top:34px}#contact .posterlink{padding:3px}}

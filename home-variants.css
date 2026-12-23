@@ -1,0 +1,49 @@
+.opening-pair .backdrop:after{background:linear-gradient(#0009,transparent 24%,transparent 54%,#000a)}
+.opening-pair .motion{z-index:3}
+#home{color:#fffaf0;text-shadow:0 2px 14px #0005}
+#home header{background:none}
+#home .titlepage{display:block;padding:0;color:inherit}
+#home .lockup{position:absolute;left:6%;right:6%;bottom:18%}
+#home .lockup h1{margin:0;font-weight:400}
+#home .lockup p{font-size:clamp(15px,1.22vw,24px);letter-spacing:.08em}
+#home .jump{margin-top:3.5svh;gap:2.5em;font-size:clamp(13px,1vw,18px)}
+#home .jump a:hover{border-color:#fff}
+#home .logo{letter-spacing:.09em;font:500 15px "PingFang SC",sans-serif}
+#home .logo i{font:italic 21px Georgia;letter-spacing:-.05em}
+#a #home,#c #home{background:linear-gradient(90deg,#0807049c,transparent 52%)}
+#a .lockup{top:49%;bottom:auto;transform:translateY(-50%)}
+#a .lockup h1{font:400 min(8.8vw,16svh)/1.2 'Songti SC',STSong,serif;letter-spacing:.16em}
+#a .lockup i{display:block;font:italic min(3.7vw,7svh)/1.1 Baskerville,Georgia,serif;letter-spacing:-.03em;margin:.2em 0 .65em}
+#a .lockup p{font-family:"Songti SC",serif}
+#b #home{background:linear-gradient(transparent 47%,#0007)}
+#b .lockup{text-align:center;bottom:11.5%}
+#b .lockup h1{font:400 min(8.3vw,13svh)/1.14 "Songti SC",STSong,"Noto Serif CJK SC",serif;letter-spacing:.18em;text-indent:.18em}
+#b .lockup p{margin-top:2svh;font-family:"Songti SC",serif;letter-spacing:.2em}
+#b .jump{justify-content:center;margin-top:2.5svh}
+#b .jump a{border:none;position:relative}
+#b .jump a:first-child:before{content:"";position:absolute;inset:-16% -17%;border:2px solid #519cff;border-radius:50%;transform:rotate(-7deg)}
+#c .lockup h1{font:600 min(8vw,14svh)/.88 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.064em}
+#c .lockup h1 span{display:block}
+#c .lockup p{margin-top:3svh;padding-top:2svh;width:fit-content;border-top:1px solid #fff9}
+#c .lockup{bottom:16%}
+#c .jump{margin-top:2svh}
+@media(max-width:760px){
+#a #home,#c #home{background:linear-gradient(transparent 40%,#0009)}
+#a .lockup,#b .lockup,#c .lockup{bottom:13%;top:auto;transform:none}
+#a .lockup h1{font-size:min(15vw,10svh)}
+#a .lockup i{font-size:min(8vw,5svh)}
+#b .lockup h1{font-size:16vw}
+#c .lockup h1{font-size:min(14vw,10svh)}
+#home .lockup p{font-size:clamp(12px,3.55vw,18px);letter-spacing:.04em}
+#home .jump{margin-top:2.6svh}
+#home .logo{font-size:13px}
+}
+
+#b #home .logo{display:inline-flex;align-items:center;gap:15px;white-space:nowrap;color:#fffaf1}
+#b #home .logo i{font:italic 400 31px/1 Didot,"Bodoni 72",Baskerville,Georgia,serif;letter-spacing:-.055em}
+#b #home .logo span{font:500 10px/1.5 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.24em;border-left:1px solid #fff8;padding-left:14px}
+@media(max-width:1050px){
+ #b #home .logo{gap:9px}
+ #b #home .logo i{font-size:25px}
+ #b #home .logo span{padding-left:9px;font-size:9px;letter-spacing:.15em}
+}

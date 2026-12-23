@@ -140,6 +140,7 @@ button {
 }
 
 .topbar-links a,
+.format-tab,
 .sample-tab,
 .ghost-button,
 .file-ui {
@@ -161,10 +162,12 @@ button {
 }
 
 .topbar-links a:hover,
+.format-tab:hover,
 .sample-tab:hover,
 .ghost-button:hover,
 .file-ui:hover,
 .topbar-links a:focus-visible,
+.format-tab:focus-visible,
 .sample-tab:focus-visible,
 .ghost-button:focus-visible,
 .file-ui:focus-visible {
@@ -305,6 +308,48 @@ button {
   margin-bottom: 22px;
 }
 
+.format-control {
+  display: grid;
+  gap: 11px;
+  margin-bottom: 20px;
+  border: 1px solid var(--line);
+  background: rgba(244, 240, 232, 0.025);
+  padding: 14px;
+}
+
+.format-control > span {
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+
+.format-switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.format-tab {
+  min-height: 44px;
+}
+
+.format-tab.is-active {
+  border-color: rgba(194, 121, 83, 0.72);
+  color: rgba(255, 226, 203, 0.94);
+  background:
+    linear-gradient(180deg, rgba(194, 121, 83, 0.12), rgba(0, 0, 0, 0.12)),
+    rgba(5, 5, 5, 0.5);
+}
+
+.sample-tab[hidden] {
+  display: none;
+}
+
+.sample-tab[data-mode-sample="film"] {
+  grid-column: 1 / -1;
+}
+
 .sample-tab {
   min-height: 46px;
 }
@@ -404,16 +449,19 @@ textarea:focus {
 
 .task-box {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px 14px;
   margin-top: 24px;
   border: 1px solid var(--line);
   background: rgba(244, 240, 232, 0.028);
   padding: 17px;
 }
 
+.task-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 14px;
+}
+
 .task-box h3 {
-  grid-column: 1 / -1;
   margin: 0 0 5px;
   border-bottom: 1px solid var(--line);
   color: var(--faint);
@@ -849,7 +897,7 @@ textarea:focus {
   }
 
   .reviewer-grid,
-  .task-box,
+  .task-options,
   .sample-switch {
     grid-template-columns: 1fr;
   }
@@ -870,6 +918,7 @@ textarea:focus {
 
 @media (max-width: 560px) {
   .topbar-links a,
+  .format-tab,
   .sample-tab,
   .ghost-button,
   .file-ui {

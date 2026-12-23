@@ -1,0 +1,56 @@
+.redhead,.redend,.note-tools{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:14px}
+.redhead{border-bottom:1px solid #354257;padding-bottom:22px;margin-bottom:32px}
+.reels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2vw}
+#contact .open-note{display:block;width:100%;text-align:left;padding:0}
+.pairshot{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.pairshot img{width:100%;height:auto}
+@media(min-width:761px){.spread-red>div:last-child{position:sticky;top:85px;align-self:start}}
+@media(max-width:760px){.spread-red>div:last-child{grid-row:1}}
+.note-tools{z-index:2}
+.reels small,.redend small{display:block;margin:18px 0 8px;font-size:13px;color:#abc0d9;letter-spacing:.06em}
+.open-note span,.spread-red h3{font:400 clamp(19px,1.58vw,28px)/1.5 var(--site-title);text-wrap:balance}
+.open-note:hover span{color:#b4d6fc}
+.redend{margin-top:34px;border-top:1px solid #354257}
+.reels dialog{background:#091425;color:#edf3fc;border:none;width:min(94vw,1280px);max-height:90svh;padding:0;overscroll-behavior:contain}
+.reels dialog::backdrop{background:#020609df}
+body:has(.reels dialog[open]){overflow:hidden}
+.note-tools{position:sticky;top:0;background:#091425;padding:12px 4%;border-bottom:1px solid #354257}
+.spread-red{display:grid;grid-template-columns:55% 1fr;gap:5%;padding:4%}
+.spread-red img+img{margin-top:8px}
+.spread-red p{font:400 16px/1.85 var(--site-text);color:#cbd7e5;margin-top:14px}
+@media(max-width:760px){.redhead{display:block}.redhead a{display:inline-block;margin-top:12px}.reels,.spread-red{grid-template-columns:1fr;gap:28px}.spread-red{padding:5%;gap:14px}.reels small{margin:12px 0 6px}.redend small{font-size:12px}}
+#contact .reels[hidden]{display:none}
+#contact .redhead{margin-bottom:10px}
+.note-switch{display:flex;gap:28px;margin-bottom:22px}
+.note-switch button{font-size:15px;color:#a7b7ce;padding:10px 0;border-bottom:1px solid transparent}
+.note-switch [aria-pressed=true]{color:#fff;border-color:#d9e4ef}
+.recent{grid-template-columns:repeat(3,minmax(0,1fr))}
+.recent .feature{aspect-ratio:16/9;object-fit:cover}
+.recent article:first-child .feature{object-position:50% 0%}
+.recent .new-images{padding:3% 5% 5%;text-align:center}
+.recent .new-images img{max-height:74vh;object-fit:contain;margin-top:24px}
+.recent dialog{width:min(94vw,960px)}
+@media(max-width:760px){.recent{grid-template-columns:1fr}.recent .new-images h3{font-size:19px}}
+.recent .open-note span{display:block;text-wrap:balance}
+.pinned{gap:4vw}
+.pinned article{display:grid;grid-template-columns:44% 1fr;gap:2vw;align-items:center}
+.pinned video,.pin-cover{width:100%;aspect-ratio:9/16;max-height:none;display:block;object-fit:contain;background:#030810}
+.pin-cover img{height:100%;object-fit:contain}
+.pinned h3{font:400 clamp(20px,1.8vw,32px)/1.5 var(--site-title);text-wrap:balance}
+.pinned p{margin:16px 0;color:#bfcbdb;font:400 15px/1.85 var(--site-text)}
+.pinned a:not(.pin-cover){font-size:14px;border-bottom:1px solid #8b9cb2}
+.pinned small{margin:0 0 14px}
+@media(max-width:1020px){.pinned{grid-template-columns:1fr;gap:32px}.pinned article{grid-template-columns:min(40%,236px) 1fr;gap:5%}}
+@media(max-width:600px){.note-switch{gap:0;justify-content:space-between}.note-switch button{font-size:clamp(12px,3.55vw,15px);white-space:nowrap}.pinned article{grid-template-columns:45% 1fr}.pinned p{font-size:13px;line-height:1.6;margin:9px 0}.pinned h3{font-size:17px}.pinned small{font-size:12px;line-height:1.6;margin:0 0 8px}.pinned a:not(.pin-cover){font-size:13px}}
+.redend small[hidden]{display:none}.redend .to-start{margin-left:auto}
+.pinned .posterlink{position:relative;display:block;border:0!important}
+.pinned .posterlink img{aspect-ratio:3/4;object-fit:cover}
+.posterlink span{position:absolute;right:8%;bottom:6%;background:#081224cc;color:white;display:grid;place-items:center;width:42px;height:42px;border-radius:100%;padding-left:3px;font:16px Arial}
+.posterlink:hover span{background:#e1452b}
+.watch{display:flex;flex-wrap:wrap;gap:8px 17px;align-items:center}
+.watch button{padding:0;font-size:14px}
+#contact .movie{width:min(90vw,43vh);max-height:96svh;background:#080d19}
+.movie button{display:block;margin-left:auto;padding:10px}
+#contact .movie video{width:100%;height:auto;max-height:80svh}
+@media(max-width:600px){.note-switch button{font-size:clamp(11px,3.23vw,15px)}.watch button{font-size:13px}.pinned article{align-items:start}}
+

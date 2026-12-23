@@ -1,0 +1,48 @@
+#journal .contents a:nth-child(2) img{object-position:50% 4%}
+#desks{background:#081326;color:#edf4ff}
+#case{--rule:#33455f;--ice:#bedaff}
+#case .case-meta,#case .bar,#case .step,#case .modes,#case .filter{display:flex;align-items:center;justify-content:space-between;gap:14px}
+#case .case-meta{font-size:14px;color:var(--ice);letter-spacing:.04em;border-bottom:1px solid var(--rule);padding-bottom:18px}
+#case h2{margin:36px 0 17px;font-size:clamp(29px,3vw,54px);text-wrap:balance}
+#case .intro{color:#ced9ea;max-width:48em;font-size:17px;line-height:1.95}
+#case .modes{justify-content:flex-start;gap:4vw;margin:24px 0 0}
+#case button{padding:0;color:var(--ice);min-height:44px}
+#case .modes button{padding:14px 0;border-bottom:3px solid transparent}
+#case .modes button[aria-pressed=true]{border-color:#abcfff;color:white}
+#case .paperwork{display:grid;grid-template-columns:56% 44%;background:#13223a}
+#case .call,#case .handoff{padding:clamp(22px,2.8vw,56px)}
+#case .call{background:#e9eef3;color:#132641}
+#case .bar{border-bottom:1px solid #8395af66;padding-bottom:14px;min-height:60px}
+#case .bar h3{font:500 22px/1.4 "PingFang SC",sans-serif}
+#case .row{display:grid;grid-template-columns:6em 1fr;padding:14px 0;border-bottom:1px solid #c4cfdb}
+#case .row b{font-weight:500;color:#254d71}
+#case .row small{display:block;color:#465c70;font-size:14px}
+#case label{display:flex;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+#case input[type=checkbox]{width:16px;height:16px;flex:none;accent-color:#bbd8ff;margin:0}
+#case #summary{margin-top:18px;color:#bddcfe;font-size:14px}
+#case #decision{margin-top:18px;font-size:17px;color:#fff1d6}
+#case .step{padding:18px 0 32px}
+#case #next{color:#08213b;background:var(--ice);padding:10px 22px;white-space:nowrap}
+#desks summary{cursor:pointer;padding:21px 0;border-top:1px solid #39485e}
+#case .filter{justify-content:flex-start;flex-wrap:wrap;gap:18px;margin:18px 0 10px}
+#case input[type=search]{background:none;border:1px solid #627893;color:white;font:inherit;width:min(100%,360px);padding:8px}
+#results{color:#acc9ee;font-size:14px}
+#scenes{max-height:320px;overflow:auto;margin:12px 0 22px}
+#scenes>div{display:grid;grid-template-columns:12% 33% 15% 40%;padding:10px 0;border-top:1px solid #33455f}
+#desks .line{border-top:1px solid #39485e;padding-top:24px;margin:0}
+#desks .sourceplan[open]{margin-bottom:28px}
+@media(max-width:800px){
+#case .paperwork{display:block}
+#case .case-meta,#case .step{align-items:flex-start;flex-direction:column;gap:6px}
+#case .modes{justify-content:space-between;gap:0;font-size:14px}
+#case .modes button{letter-spacing:-.04em}
+#case .call,#case .handoff{padding:16px}
+#case .row{grid-template-columns:4.3em 1fr;font-size:15px}
+#case .bar h3{font-size:19px}
+#case .bar small{font-size:12px}
+#case .filter{gap:12px}
+#scenes>div{grid-template-columns:24% 52% 24%;font-size:14px}
+#scenes span:last-child{grid-column:2/-1;color:#b4c5db}
+#case .intro,#case #decision{font-size:16px}
+#case .step{gap:14px}
+}

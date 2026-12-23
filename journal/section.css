@@ -1,0 +1,29 @@
+#journal{background:#e1e9ec;color:#122738;--edge:#aebdc5;--gold:#375d74;--muted:#455d6c;--serif:"FZLanTingHeiS-EL-GB","PingFang SC",sans-serif;padding:clamp(44px,5vw,88px) 0;color-scheme:light}
+#journal h2{font-weight:400;display:flex;align-items:baseline;gap:20px;border-bottom:1px solid #415662;padding-bottom:20px}
+#journal small{letter-spacing:.08em;font-size:13px;margin:0 0 8px}
+#journal h2 small{letter-spacing:.22em}
+#journal .edition{display:grid;grid-template-columns:1.12fr 1fr;gap:5%;padding:32px 0 40px}
+#journal img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+#journal .edition>a img{margin-bottom:23px}
+#journal h3{font-size:clamp(19px,1.58vw,27px);line-height:1.45;font-weight:400;text-wrap:pretty}
+#journal .edition>a h3{font-size:clamp(27px,2.38vw,42px)}
+#journal p{margin-top:12px;line-height:1.8}
+#journal .contents{display:grid;grid-template-rows:repeat(5,1fr)}
+#journal .contents a{display:grid;grid-template-columns:26% 1fr;align-items:center;gap:6%;padding:13px 0;border-bottom:1px solid var(--edge)}
+#journal .contents a:first-child{padding-top:0}
+#journal .contents a:last-child{border:0;padding-bottom:0}
+#journal .contents img{aspect-ratio:1.76}
+#journal .rows{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;border-top:1px solid #415662}
+#journal .rows a{border:0;font-size:16px}
+#journal .rows span{color:#405d70;font-size:13px}
+#journal a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em}
+@media(max-width:900px){
+#journal .edition,#journal .rows{display:block}
+#journal .edition{padding:22px 0 28px}
+#journal .contents{margin-top:28px;display:block}
+#journal .contents a{gap:5%;grid-template-columns:30% 1fr}
+#journal .contents img{aspect-ratio:1.35}
+#journal h3{font-size:18px}
+#journal .rows a{min-height:48px;border-bottom:1px solid var(--edge)}
+#journal small{font-size:12px}
+}

@@ -1,0 +1,34 @@
+@font-face{font-family:BookCN;src:local("ChillJinshuSongGBKMedium"),local("寒蝉锦书宋GBKMedium")}
+@font-face{font-family:InkCN;src:local("FZYBKSJW--GB1-0"),local("方正硬笔楷书简体")}
+#about.book{--display:BookCN,"Songti SC",serif;--copy:"Songti SC","Noto Serif CJK SC",serif;--latin:Didot,Georgia,serif;--weight:400;--space:.035em}
+#about.clean{--display:"PingFang SC","Microsoft YaHei",sans-serif;--copy:var(--display);--latin:"Helvetica Neue",Arial,sans-serif;--weight:500;--space:.005em}
+#about.ink{--display:InkCN,"Kaiti SC",KaiTi,serif;--copy:"FangSong_GB2312",FangSong,"Songti SC",serif;--latin:"Snell Roundhand",Baskerville,cursive;--weight:400;--space:.025em}
+#about #who,#about .story .bio-copy p:first-child{font-family:var(--display);font-weight:var(--weight);letter-spacing:var(--space)}
+#about #who{letter-spacing:.15em}
+#about #who i{font-family:var(--latin);font-style:normal;letter-spacing:-.025em}
+#about .story .bio-copy{font-family:var(--copy);letter-spacing:var(--space)}
+#about .story .bio-copy span{font-family:var(--latin);letter-spacing:-.02em;font-style:normal}
+#about.book .bio-copy,#about.ink .bio-copy{font-size:clamp(18px,1.41vw,23px);line-height:1.85}
+#about.book #who i{font-style:italic}
+#about.clean #who i{font-weight:300;letter-spacing:.1em;font-size:.68em;text-transform:uppercase}
+#about.clean .bio-copy span{font-weight:300}
+#about.clean .story .bio-copy{font-weight:300}
+#about.ink .story .bio-copy p:first-child{font-size:clamp(24px,2.05vw,35px);line-height:1.6}
+#about.ink .story .bio-copy span{font-family:Palatino,serif;font-size:.95em;font-style:italic}
+#about.ink #who{font-size:clamp(24px,2.15vw,36px)}
+#about.ink #who i{font-size:1.04em;letter-spacing:0}
+#about.book .jump,#about.ink .jump{font-family:var(--copy);font-size:16px}
+@media(max-width:760px){
+#about.book .story .bio-copy,#about.ink .story .bio-copy{font-size:17px;line-height:1.8}
+#about.ink .story .bio-copy p:first-child{font-size:22px}
+#about.clean #who i{font-size:clamp(13px,3.6vw,20px)}
+#about.ink #who{font-size:34px}
+#about.ink #who i{font-size:.74em}
+}
+@media(min-width:761px){
+#about.ink .story .bio-copy p:first-child{font-size:clamp(22px,1.85vw,32px);line-height:1.78}
+}
+@media(max-width:760px){
+#about .story .bio-copy p,#about .story .bio-copy p:first-child{text-wrap:balance}
+#about.ink .story .bio-copy p:first-child{font-size:20px}
+}

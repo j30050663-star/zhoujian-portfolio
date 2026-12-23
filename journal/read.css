@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+html{scroll-padding-top:85px}
+body{margin:0;color:#152938;background:#f2f5f5;font:18px/1.95 "PingFang SC","Microsoft YaHei",sans-serif}
+header,footer{display:flex;justify-content:space-between;gap:25px;align-items:center;font-size:15px}
+header{position:sticky;top:0;padding:15px 5vw;background:#050d1d;color:#eef4fa;z-index:1;letter-spacing:.05em}
+a{color:inherit;text-decoration:none}
+a:hover,article a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+article a{color:#235777;overflow-wrap:anywhere}
+main{width:min(90%,760px);margin:clamp(45px,6vw,100px) auto}
+h1,h2,h3{line-height:1.46;text-wrap:pretty}
+h1{font:400 clamp(31px,3.4vw,54px)/1.38 "FZLanTingHeiS-EL-GB","PingFang SC",sans-serif;margin:.4em 0}
+small,.by,figcaption,article p:has(>em:only-child){font-size:14px;color:#4d6779}
+.by{margin-bottom:34px}
+details,footer{border-block:1px solid #b0c1ca;padding:15px 0;margin:35px auto;font-size:16px}
+summary{cursor:pointer;color:#27485d}
+details a{display:block;padding:7px 0}
+footer{margin-top:72px}
+footer a:last-child{white-space:nowrap}
+h2{margin-top:2.3em;font-size:1.57em}
+h3{margin-top:2em;font-size:1.21em}
+hr{display:none}
+figure,.scroll,article p:has(>img){width:min(90vw,1010px);margin:2em 0 1em;position:relative;left:50%;transform:translateX(-50%)}
+figure{margin-top:1em}
+img{display:block;max-width:100%;max-height:78vh;margin:auto;object-fit:contain}
+figcaption{text-align:right;margin-top:6px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;font-size:15px;line-height:1.7;width:100%;min-width:630px;text-align:left}
+th,td{padding:14px;vertical-align:top;border-bottom:1px solid #bbcad2}
+th{background:#dce6eb}
+td:first-child{min-width:8em}
+table:has(img){table-layout:fixed;min-width:0;font-size:14px}
+table:has(img) :is(th,td){background:none;border:0;padding:5px;font-weight:400;min-width:0;text-align:center}
+td img{width:100%;max-height:60vh}
+blockquote{margin:30px 0;padding:1px 1.5em;background:#e3ebee;border-left:2px solid #4a6879}
+ol{padding-left:1.6em;font-size:15px}
+@media(max-width:720px){
+body{font-size:17px}
+header{font-size:13px}
+h2{font-size:1.35em}
+table:has(img){font-size:12px}
+table:has(th:nth-child(3)):has(img){min-width:570px}
+.scroll:not(:has(img))::before,.scroll:has(th:nth-child(3)):has(img)::before{content:"左右滑动查看完整对照";font-size:12px;color:#486176}
+footer{font-size:14px}
+}
+img{height:auto}
+
+figure.cover{width:100%;margin:1.6em 0}figure.cover img{max-height:64svh}figure.cover figcaption{text-align:center}

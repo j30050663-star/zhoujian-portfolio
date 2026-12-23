@@ -1,684 +1,178 @@
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>周简｜影视制片与 AI 制片作品集</title>
-    <meta
-      name="description"
-      content="周简的影视制片与 AI 制片作品集，展示平台内容判断、剧集开发、AI 制片统筹、Agent 模拟工作台与原创 AI 短片《晚风渐熟》。"
-    />
-    <meta name="author" content="周简" />
-    <meta name="theme-color" content="#080807" />
-    <link rel="canonical" href="https://www.zhoujianstudio.com/" />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="周简作品集" />
-    <meta property="og:title" content="周简｜影视制片与 AI 制片作品集" />
-    <meta
-      property="og:description"
-      content="从平台内容判断、剧集开发到 AI 制片统筹与原创短片，查看周简如何把内容、制作、成本和交付放在一起判断。"
-    />
-    <meta property="og:url" content="https://www.zhoujianstudio.com/" />
-    <meta
-      property="og:image"
-      content="https://www.zhoujianstudio.com/assets/hero-poster.jpg"
-    />
-    <meta
-      property="og:image:secure_url"
-      content="https://www.zhoujianstudio.com/assets/hero-poster.jpg"
-    />
-    <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1600" />
-    <meta property="og:image:height" content="900" />
-    <meta property="og:image:alt" content="周简影视制片与 AI 制片作品集首页" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="周简｜影视制片与 AI 制片作品集" />
-    <meta
-      name="twitter:description"
-      content="平台内容判断、剧集开发、AI 制片统筹、Agent 模拟工作台与原创 AI 短片。"
-    />
-    <meta
-      name="twitter:image"
-      content="https://www.zhoujianstudio.com/assets/hero-poster.jpg"
-    />
-
-    <meta itemprop="name" content="周简｜影视制片与 AI 制片作品集" />
-    <meta
-      itemprop="description"
-      content="平台内容判断、剧集开发、AI 制片统筹、Agent 模拟工作台与原创 AI 短片。"
-    />
-    <meta
-      itemprop="image"
-      content="https://www.zhoujianstudio.com/assets/hero-poster.jpg"
-    />
-    <link rel="stylesheet" href="./styles.css?v=20260810-film1" />
-  </head>
-  <body class="cinematic-production-home startup-pending">
-    <div class="video-fallback" aria-hidden="true"></div>
-    <video
-      class="scroll-video"
-      src="./assets/hero-scroll.mp4?v=20260704-mobile-fix1"
-      data-desktop-src="./assets/hero-scroll.mp4?v=20260704-mobile-fix1"
-      data-mobile-src="./assets/hero-scroll.mp4?v=20260704-video1"
-      poster="./assets/hero-poster.jpg?v=20260704-mobile-fix1"
-      preload="metadata"
-      autoplay
-      loop
-      muted
-      playsinline
-      webkit-playsinline
-      aria-label="夜间片场滚动视频背景"
-    ></video>
-    <div class="film-overlay" aria-hidden="true"></div>
-    <div class="noise-layer" aria-hidden="true"></div>
-    <div class="scanline-layer" aria-hidden="true"></div>
-    <div class="startup-overlay" aria-label="系统启动动画">
-      <div class="startup-panel">
-        <p>正在启动 AI 制片作品集系统...</p>
-        <p>正在读取项目档案...</p>
-        <p>正在同步 AI 智能体模块...</p>
-        <p>访问已开启</p>
-      </div>
-    </div>
-
-    <header class="topline" aria-label="作品集导航">
-      <a href="#home" data-preview="系统首页 / 文件入口 / 制片控制台">00 / 首页</a>
-      <a href="#platform" data-preview="平台案例 / 内容策略 / 项目判断">01 / 四大平台内容研究</a>
-      <a href="#lab" data-preview="故事成立 / 平台匹配 / 市场转化">02 / 剧集开发与投资判断 Agent</a>
-      <a href="#production" data-preview="镜头判断 / 成本控制 / 成片交付">03 / AI 制片统筹 Agent</a>
-      <a href="#film" data-preview="原创短片 / 成片观看 / 制作验证">04 / AI 原创短片</a>
-      <a href="#research" data-preview="影像风格 / 提示词方法 / AI 作者研究">05 / AI导演调研</a>
-      <a href="#contact" data-preview="复制联系方式 / 打开文件 / 联系我">06 / 联系方式</a>
-    </header>
-
-    <aside class="scroll-progress" aria-label="滚动进度">
-      <span class="progress-index">00</span>
-      <span class="progress-track">
-        <span class="progress-fill"></span>
-        <span class="progress-dot"></span>
-      </span>
-      <span class="progress-section">首页</span>
-      <span class="progress-label">滚动 / 时间</span>
-    </aside>
-
-    <div class="file-loader" hidden aria-live="polite">
-      <p>正在读取文件...</p>
-      <p>正在打开档案窗口...</p>
-    </div>
-
-    <section class="file-modal" hidden role="dialog" aria-modal="true" aria-labelledby="file-modal-title">
-      <div class="file-modal__backdrop" data-file-close></div>
-      <div class="file-modal__panel" tabindex="-1">
-        <button class="file-modal__close" type="button" data-file-close aria-label="关闭文件预览">关闭</button>
-        <div class="file-modal__head">
-          <span>档案窗口</span>
-          <h2 id="file-modal-title">文件标题</h2>
-        </div>
-        <div class="file-modal__preview">
-          <div class="file-modal__notice">
-            <span>文件较大</span>
-            <p>大陆网络下直接预览可能较慢。建议优先使用新窗口打开或下载文件。</p>
-            <button class="file-modal__load" type="button">在此预览</button>
-          </div>
-          <iframe title="PDF 预览区域" loading="lazy"></iframe>
-        </div>
-        <div class="file-modal__actions">
-          <a class="file-modal__download" href="#" download>下载文件</a>
-          <a class="file-modal__open" href="#" target="_blank" rel="noopener noreferrer">新窗口打开</a>
-        </div>
-      </div>
-    </section>
-
-    <main class="timeline">
-      <section class="scene hero-scene" id="home" data-section="Home" data-scene="00">
-        <div class="scene-stage hero-stage">
-          <div class="scene-copy hero-copy">
-            <p class="scene-index">00 / 系统首页</p>
-            <h1>周简AI作品集</h1>
-            <p class="hero-subtitle single-line-copy">
-              我关注 AI 进入影视生产后，制片人怎样判断内容、组织制作、控制成本，并把创意稳定交付出来。
-            </p>
-          </div>
-
-          <div class="hero-files" aria-label="作品集文件夹入口">
-            <a
-              class="folder-window pdf-window"
-              href="./assets/zhou-jian-ai-portfolio.pdf?v=20260810"
-              data-desktop-href="./assets/zhou-jian-ai-portfolio.pdf?v=20260810"
-              data-mobile-href="./assets/zhou-jian-ai-portfolio-mobile.pdf?v=20260810"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span class="folder-tab">
-                <span class="folder-tab-default">制片作品集 / 文件入口</span>
-                <span class="folder-tab-ready">状态 / 可打开</span>
-              </span>
-              <strong>制片作品集浏览</strong>
-              <p>打开完整 PDF 文件窗口查看制片向作品集</p>
-              <span class="folder-action">点击打开文件</span>
-            </a>
-            <a
-              class="folder-window report-window"
-              href="./assets/monthly-viewing-report.pdf"
-              data-desktop-href="./assets/monthly-viewing-report.pdf"
-              data-mobile-href="./assets/monthly-viewing-report-mobile.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span class="folder-tab">
-                <span class="folder-tab-default">观影月报 / 文件入口</span>
-                <span class="folder-tab-ready">状态 / 可打开</span>
-              </span>
-              <strong>月度观影报告</strong>
-              <p>打开完整 PDF 文件窗口查看月度观影和创作观察</p>
-              <span class="folder-action">点击打开文件</span>
-            </a>
-          </div>
-
-          <div class="scene-summary">
-            <article>
-              <span>角色</span>
-              <p>影视制片 / AI 视频制片</p>
-            </article>
-            <article>
-              <span>工作重点</span>
-              <p>内容判断、制作组织、AI 镜头管理</p>
-            </article>
-          </div>
-
-          <p class="field-note page-footer-note">
-            <span>2026 / 周简</span>
-            <span>AI影视制片 / 作品集</span>
-          </p>
-        </div>
-      </section>
-
-      <section class="agent-lab-section" aria-labelledby="agent-lab-title">
-        <div class="agent-lab">
-          <div class="agent-lab__head">
-            <p class="scene-index">Agent 入口 / 工作台</p>
-            <h2 id="agent-lab-title">AI Agent Lab</h2>
-            <p>我把影视制片、剧本审读和 AI 视频生产流程，整理成可以展示、追踪和检查的 Agent 原型。</p>
-          </div>
-          <div class="agent-lab__grid">
-            <article class="folder-window agent-card">
-              <span class="folder-tab">
-                <span class="folder-tab-default">02 / Agent 入口</span>
-                <span class="folder-tab-ready">状态 / 可打开</span>
-              </span>
-              <strong>剧集开发与投资判断 Agent</strong>
-              <p>上传小说、故事梗概或剧本材料，模拟生成项目判断结果。</p>
-              <div class="agent-card__actions">
-                <a href="agents/script-agent/index.html">查看方法说明</a>
-                <a href="script-agent-simulator/index.html">进入模拟工作台</a>
-              </div>
-            </article>
-            <article class="folder-window agent-card">
-              <span class="folder-tab">
-                <span class="folder-tab-default">03 / Agent 入口</span>
-                <span class="folder-tab-ready">状态 / 可打开</span>
-              </span>
-              <strong>AI 制片统筹 Agent</strong>
-              <p>输入剧本片段或镜头需求，模拟拆解 AI / 真人 / CG 边界，并生成镜头生产表、模型建议和交付风险。</p>
-              <div class="agent-card__actions">
-                <a href="agents/ai-production-agent/index.html">查看方法说明</a>
-                <a href="ai-production-simulator/index.html">进入模拟工作台</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="scene scene-platform" id="platform" data-section="四大平台内容研究" data-scene="01">
-        <div class="scene-stage scene-platform__inner">
-          <div class="scene-platform__eyebrow">01 / 四大平台内容研究</div>
-
-          <div class="scene-platform__hero">
-            <h2 class="scene-platform__title mobile-wrap-title">
-              从公开案例看平台怎样选择、包装和验证项目
-            </h2>
-            <p class="scene-platform__subtitle">
-              我不把平台偏好停在几句标签上。我更关心一个项目为什么被选择、如何被包装、观众实际接住了什么，以及播出后什么会继续被讨论。
-            </p>
-          </div>
-
-          <div class="scene-platform__intro-grid">
-            <article class="info-block">
-              <div class="info-block__label">项目概述</div>
-              <p>
-                这组研究不把平台偏好停在几句标签上。剧集项目真正进入平台时，不只看题材像不像、演员够不够热，也要看它能不能被观众快速理解，三集之后靠什么留人，平台有没有清楚的宣传角度，播出后观众接住的是不是同一个东西。
-              </p>
-              <p>
-                腾讯视频、爱奇艺、优酷、芒果系被放在一起观察，重点看它们在项目选择、类型表达、宣传卖点和观众反馈上的差异。这里的芒果系不只指芒果TV，也包括湖南卫视、金鹰独播剧场、综艺资源和艺人宣传渠道。
-              </p>
-              <p>
-                这页不做具体项目的平台匹配，也不展示同一项目的四平台改写。它更像一组内容判断样本：把公开案例转成项目开发里能继续追问的问题。
-              </p>
-            </article>
-
-            <article class="info-block">
-              <div class="info-block__label">研究问题</div>
-              <ul class="info-list">
-                <li><span>01</span> 项目靠什么启动：演员、版权、题材、主创，还是一个普通观众能立刻进入的故事入口。</li>
-                <li><span>02</span> 项目靠什么承接：观众点开之后，能不能持续得到情节推进、人物变化、情绪回报或类型快感。</li>
-                <li><span>03</span> 平台怎样包装：定档海报、预告、角色物料、站内推荐和播出期话题里，平台放大了什么，又回避了什么。</li>
-                <li><span>04</span> 观众实际接住什么：平台想卖的，和观众真正讨论的，是否是同一个东西。</li>
-              </ul>
-            </article>
-
-            <article class="info-block">
-              <div class="info-block__label">研究方法</div>
-              <p>
-                研究主要来自公开资料和案例对照。材料包括官方片单、年报、播出信息、主创采访、备案与官方物料；也结合热度榜、豆瓣、微博、短视频讨论和主流媒体剧评进行观察。
-              </p>
-              <p>
-                案例上，不把每部剧写成单独剧评，而是放回平台环境里看：平台为什么要它，平台怎样卖它，观众接住了什么，它对新项目有什么提醒。
-              </p>
-              <p>
-                横向对照时，样本会被放进几个方向里看：大众入口、类型承诺、强启动、版权改编、系列内容、情感关系与台网表达。留下的不是某部剧好不好，而是下一次看项目时应该继续问什么。
-              </p>
-            </article>
-          </div>
-
-          <div class="platform-research">
-            <div class="platform-research__left">
-              <div class="platform-research__label">平台判断样本</div>
-
-              <div class="platform-tabs" role="tablist" aria-label="四大平台内容研究">
-                <button class="platform-tab is-active" id="platform-tab-tencent" data-platform="tencent" type="button" role="tab" aria-controls="platform-panel" aria-selected="true" tabindex="0">
-                  <span class="platform-tab__logo-wrap">
-                    <img src="./assets/logos/tencent-video.svg" alt="腾讯视频 logo" class="platform-tab__logo" />
-                  </span>
-                  <span class="platform-tab__text">
-                    <span class="platform-tab__name">腾讯视频</span>
-                    <span class="platform-tab__desc">大众入口和传播场面要同时成立</span>
-                  </span>
-                </button>
-
-                <button class="platform-tab" id="platform-tab-iqiyi" data-platform="iqiyi" type="button" role="tab" aria-controls="platform-panel" aria-selected="false" tabindex="-1">
-                  <span class="platform-tab__logo-wrap">
-                    <img src="./assets/logos/iqiyi.svg" alt="爱奇艺 logo" class="platform-tab__logo" />
-                  </span>
-                  <span class="platform-tab__text">
-                    <span class="platform-tab__name">爱奇艺</span>
-                    <span class="platform-tab__desc">类型承诺和持续回报更重要</span>
-                  </span>
-                </button>
-
-                <button class="platform-tab" id="platform-tab-youku" data-platform="youku" type="button" role="tab" aria-controls="platform-panel" aria-selected="false" tabindex="-1">
-                  <span class="platform-tab__logo-wrap">
-                    <img src="./assets/logos/youku.svg" alt="优酷 logo" class="platform-tab__logo" />
-                  </span>
-                  <span class="platform-tab__text">
-                    <span class="platform-tab__name">优酷</span>
-                    <span class="platform-tab__desc">强启动之后，内容必须接得住</span>
-                  </span>
-                </button>
-
-                <button class="platform-tab" id="platform-tab-mango" data-platform="mango" type="button" role="tab" aria-controls="platform-panel" aria-selected="false" tabindex="-1">
-                  <span class="platform-tab__logo-wrap">
-                    <img src="./assets/logos/mangotv.svg" alt="芒果TV logo" class="platform-tab__logo" />
-                  </span>
-                  <span class="platform-tab__text">
-                    <span class="platform-tab__name">芒果系</span>
-                    <span class="platform-tab__desc">情感关系和台网表达要一起看</span>
-                  </span>
-                </button>
-              </div>
-            </div>
-
-            <div class="platform-research__right">
-              <div class="platform-panel" id="platform-panel" role="tabpanel" aria-labelledby="platform-tab-tencent" aria-live="polite"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="scene script-agent-scene" id="lab" data-section="剧集开发与投资判断 Agent" data-scene="02">
-        <div class="scene-stage script-agent__inner">
-          <div class="script-agent__eyebrow">02 / 剧集开发与投资判断 Agent</div>
-
-          <header class="script-agent__hero">
-            <h2 class="script-agent__title mobile-wrap-title">我把制片判断整理成剧集开发与投资判断 Agent</h2>
-            <p class="script-agent__subtitle">
-              这不是炫工具，而是把剧集公司在项目开发里真正要问的问题，整理成可以反复使用的判断方法：内容本身值不值得继续做，如果内容成立，它能不能被市场、平台和观众接住。
-            </p>
-          </header>
-
-          <div class="script-agent__thesis">
-            <article class="thesis-card">
-              <span class="thesis-card__num">01</span>
-              <h3>内容是否成立</h3>
-              <p>
-                不只看题材、版权、作者名气或社交平台热度，而是判断这个故事能不能写长、人物关系能不能持续变化、公司是否值得继续投入。
-              </p>
-            </article>
-
-            <article class="thesis-card">
-              <span class="thesis-card__num">02</span>
-              <h3>市场能否接住</h3>
-              <p>
-                内容成立之后，再判断它能不能进入平台语境、市场语境和观众语境，是否具备清楚的宣发入口和商业钩子。
-              </p>
-            </article>
-
-            <article class="thesis-card thesis-card--quiet">
-              <span class="thesis-card__num">判断</span>
-              <h3>我的判断立场</h3>
-              <p>
-                AI 不替我决定项目好坏，它负责把风险、证据和追问整理清楚。最终取舍仍然站在制片人和公司投入价值上。
-              </p>
-            </article>
-          </div>
-
-          <div class="script-agent-console">
-            <aside class="script-agent-tabs" role="tablist" aria-label="剧集开发与投资判断模块">
-              <button class="script-agent-tab is-active" id="script-tab-stage" type="button" data-agent-tab="stage" role="tab" aria-controls="script-agent-panel" aria-selected="true" tabindex="0">
-                <span>01</span>
-                <strong>按项目阶段判断</strong>
-                <em>不同材料不用同一把尺子</em>
-              </button>
-
-              <button class="script-agent-tab" id="script-tab-content" type="button" data-agent-tab="content" role="tab" aria-controls="script-agent-panel" aria-selected="false" tabindex="-1">
-                <span>02</span>
-                <strong>内容成立判断</strong>
-                <em>观众入口 / 长剧支撑 / 公司价值</em>
-              </button>
-
-              <button class="script-agent-tab" id="script-tab-jury" type="button" data-agent-tab="jury" role="tab" aria-controls="script-agent-panel" aria-selected="false" tabindex="-1">
-                <span>03</span>
-                <strong>多评委审读</strong>
-                <em>不是投票，而是找出关键风险</em>
-              </button>
-
-              <button class="script-agent-tab" id="script-tab-female" type="button" data-agent-tab="female" role="tab" aria-controls="script-agent-panel" aria-selected="false" tabindex="-1">
-                <span>04</span>
-                <strong>大女主专项</strong>
-                <em>不看营销标签，只看剧情证据</em>
-              </button>
-
-              <button class="script-agent-tab" id="script-tab-market" type="button" data-agent-tab="market" role="tab" aria-controls="script-agent-panel" aria-selected="false" tabindex="-1">
-                <span>05</span>
-                <strong>市场平台转化</strong>
-                <em>平台、宣发和商业钩子</em>
-              </button>
-
-              <button class="script-agent-tab" id="script-tab-output" type="button" data-agent-tab="output" role="tab" aria-controls="script-agent-panel" aria-selected="false" tabindex="-1">
-                <span>06</span>
-                <strong>最终输出</strong>
-                <em>继续、修改、补证据或止损</em>
-              </button>
-            </aside>
-
-            <main class="script-agent-panel" id="script-agent-panel" role="tabpanel" aria-labelledby="script-tab-stage" aria-live="polite"></main>
-          </div>
-        </div>
-      </section>
-
-      <section class="scene ai-production-scene" id="production" data-section="AI 制片统筹 Agent" data-scene="03">
-        <div class="scene-stage ai-production__inner">
-          <div class="ai-production__eyebrow">03 / AI 制片统筹 Agent</div>
-
-          <header class="ai-production__hero">
-            <div>
-              <h2 class="ai-production__title mobile-wrap-title">
-                AI 进入制作后 真正要管的是判断 成本和交付
-              </h2>
-              <p class="ai-production__subtitle">
-                一个镜头能生成，不代表它适合进入正片。我的工作是让 AI 素材能够被导演、剪辑、后期、制片和法务接住，而不是只停留在看起来完成的生成效果上。
-              </p>
-            </div>
-
-            <div class="ai-production__position-card">
-              <span>制片统筹系统</span>
-              <p>
-                这不是直接生成视频的工具，而是一套 AI 制片统筹系统：从剧本、分镜、角色设定和场景设定出发，判断镜头生产方式、管理生成任务，并检查素材是否具备正式交付条件。
-              </p>
-            </div>
-          </header>
-
-          <div class="ai-production__input-strip">
-            <span class="input-strip__label">输入材料</span>
-            <span>剧本</span>
-            <span>分镜</span>
-            <span>角色设定</span>
-            <span>场景设定</span>
-            <span>影像风格参考</span>
-            <span>模型策略</span>
-            <span>后期交付标准</span>
-            <span>授权要求</span>
-          </div>
-
-          <div class="production-board">
-            <aside class="production-board__flow" role="tablist" aria-label="AI 制片统筹模块">
-              <div class="flow-line" aria-hidden="true">
-                <span class="flow-line__pulse"></span>
-              </div>
-
-              <button class="flow-node is-active" id="production-tab-classify" type="button" data-production-module="classify" role="tab" aria-controls="production-module-panel" aria-selected="true" tabindex="0">
-                <span class="flow-node__index">01</span>
-                <span class="flow-node__content">
-                  <strong>镜头归类与制作方式判断</strong>
-                  <em>AI 可生成 / 真人拍摄 / 混合制作</em>
-                </span>
-              </button>
-
-              <button class="flow-node" id="production-tab-task" type="button" data-production-module="task" role="tab" aria-controls="production-module-panel" aria-selected="false" tabindex="-1">
-                <span class="flow-node__index">02</span>
-                <span class="flow-node__content">
-                  <strong>AI 镜头任务单与生成管理</strong>
-                  <em>提示词 / 模型 / 资产 / 轮次 / 成本 / 停止条件</em>
-                </span>
-              </button>
-
-              <button class="flow-node" id="production-tab-handoff" type="button" data-production-module="handoff" role="tab" aria-controls="production-module-panel" aria-selected="false" tabindex="-1">
-                <span class="flow-node__index">03</span>
-                <span class="flow-node__content">
-                  <strong>成片交接与风险检查</strong>
-                  <em>母版 / 质检 / 色彩 / 声音 / 授权 / 标注</em>
-                </span>
-              </button>
-            </aside>
-
-            <main class="production-board__panel" id="production-module-panel" role="tabpanel" aria-labelledby="production-tab-classify" aria-live="polite"></main>
-          </div>
-
-          <div class="ai-production__review">
-            <div class="review-title">
-              <span>人工复核节点</span>
-              <h3>这套系统可以提前暴露问题，但不能替代关键岗位的最终判断。</h3>
-            </div>
-
-            <div class="review-grid">
-              <div><span>导演</span>确认镜头是否进入正片</div>
-              <div><span>摄影指导</span>确认画面风格</div>
-              <div><span>剪辑</span>确认前后镜头能否接上</div>
-              <div><span>后期</span>确认母版、代理和质检</div>
-              <div><span>法务</span>确认授权和标注风险</div>
-              <div><span>制片</span>确认成本、时间和替代方案</div>
-            </div>
-          </div>
-
-          <footer class="ai-production__footer-quote">
-            <span>我的判断</span>
-            <p>
-              AI 可以提高效率，但不能替代制片判断。真正重要的不是生成更多画面，而是知道哪些画面值得生成，哪些画面必须停下来交给人处理，哪些素材具备进入正式后期的交付条件。
-            </p>
-            <a class="production-proof-link" href="#film">查看最终成片 / 《晚风渐熟》</a>
-          </footer>
-        </div>
-      </section>
-
-      <section class="scene film-scene" id="film" data-section="AI 原创短片" data-scene="04">
-        <div class="scene-stage film-stage">
-          <p class="scene-index">04 / AI 原创短片</p>
-
-          <header class="film-heading">
-            <div>
-              <span class="film-kicker">个人 AI 叙事短片 / 最终成片 / 2026</span>
-              <h2>《晚风渐熟》</h2>
-            </div>
-            <p class="film-logline">
-              一部歌手十周年纪录片，迫使习惯用工作回避感情的制片人面对十年前的未答之问，也面对眼前不愿再替他追问的人。
-            </p>
-          </header>
-
-          <figure class="film-hero">
-            <img src="./assets/wanfeng-jian-shu-key-visual.jpg" alt="AI 原创短片《晚风渐熟》主视觉" />
-            <button class="film-play" type="button" aria-controls="wanfeng-film" aria-expanded="false">
-              <span aria-hidden="true">▶</span>
-              <span class="film-play-label">播放最终成片</span>
-            </button>
-          </figure>
-
-          <div class="film-player" hidden>
-            <video id="wanfeng-film" controls preload="metadata" poster="./assets/wanfeng-jian-shu-key-visual.jpg">
-              <source src="./assets/wanfeng-jian-shu-film.mp4?v=20260810-final" type="video/mp4" />
-              当前浏览器无法播放这支短片。
-            </video>
-          </div>
-
-          <div class="film-meta" aria-label="短片项目信息">
-            <article><span>当前状态</span><p>最终成片 / 已完成</p></article>
-            <article><span>类型</span><p>都市情感 / AI 叙事短片</p></article>
-            <article><span>时长</span><p>1 分 53 秒</p></article>
-            <article><span>制作方式</span><p>AI 影像生成 / 配音与声音设计 / 后期剪辑</p></article>
-            <article><span>我的工作</span><p>编剧开发、制片统筹、视觉资产、镜头生成、剪辑与交付</p></article>
-          </div>
-
-          <div class="film-statement">
-            <span>故事梗概</span>
-            <p>
-              纪录片制片人沈砚正在为旧日恋人、歌手 Rin 制作出道十周年纪录片。参与项目的编剧周晓雨从一段十年前的旧电梯录音和五年前的发布会回答里，看见沈砚一直用工作与“为对方好”回避真正的关系选择。纪录片试映结束后，她把关于 Rin 的取舍重新问回两个人之间，也拒绝继续替沈砚说出答案。直到雨后的河岸夜路，沈砚第一次放下工作，主动说出自己仍想见她；周晓雨没有替他把话说完，只要求他以后别再等她追问。
-            </p>
-          </div>
-
-          <div class="film-statement">
-            <span>制作说明</span>
-            <p>
-              短片以“同一个问题在两段关系中重复”为叙事线索，用现代电梯、十年前的旧电梯、周晓雨住处、Rin 发布会、空放映厅和河岸夜路连接现在、十年前与五年前三层时间。我把剧本拆成可生产的镜头，建立三位人物、多套服装和多个空间的视觉资产，再按表演、双人调度、镜面反射与场景连续性的难度安排生成测试。后期处理包括失败镜头替换、人物与服装一致性检查、对白配音、环境声、字幕、剪辑和 4K 成片输出，用一支完整短片验证 AI 制片统筹 Agent 中关于判断、成本与交付的工作方法。
-            </p>
-          </div>
-
-          <div class="film-stills" aria-label="《晚风渐熟》成片静帧">
-            <figure class="film-still film-still--wide">
-              <img src="./assets/wanfeng-still-river-wide.jpg" alt="《晚风渐熟》江边夜景远景" loading="lazy" />
-              <figcaption>江边夜景 / 关系停顿</figcaption>
-            </figure>
-            <figure class="film-still">
-              <img src="./assets/wanfeng-still-river-close.jpg" alt="《晚风渐熟》江边人物近景" loading="lazy" />
-              <figcaption>人物近景 / 情绪靠近</figcaption>
-            </figure>
-            <figure class="film-still">
-              <img src="./assets/wanfeng-still-modern-elevator.jpg" alt="《晚风渐熟》现代电梯场景" loading="lazy" />
-              <figcaption>现代电梯 / 现实空间</figcaption>
-            </figure>
-            <figure class="film-still film-still--tall">
-              <img src="./assets/wanfeng-still-old-elevator.jpg" alt="《晚风渐熟》旧电梯场景" loading="lazy" />
-              <figcaption>旧电梯 / 记忆空间</figcaption>
-            </figure>
-            <figure class="film-still">
-              <img src="./assets/wanfeng-still-press-conference.jpg" alt="《晚风渐熟》发布会场景" loading="lazy" />
-              <figcaption>发布会 / 公共凝视</figcaption>
-            </figure>
-            <figure class="film-still film-still--wide">
-              <img src="./assets/wanfeng-still-screening-room.jpg" alt="《晚风渐熟》放映厅场景" loading="lazy" />
-              <figcaption>放映厅 / 关系余波</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="scene" id="research" data-section="AI 导演调研" data-scene="05">
-        <div class="scene-stage research-stage">
-          <p class="scene-index">05 / AI导演调研</p>
-          <div class="scene-copy">
-            <h2 class="research-title single-line-title">我看 AI 影像创作者不是比谁画面更酷</h2>
-            <p class="single-line-copy">
-              我会看他们怎样做创作选择：先立世界、先抓观众、先满足类型期待，还是先服务项目目标。
-            </p>
-          </div>
-          <div class="director-samples" aria-label="AI 导演调研样本">
-            <article class="director-sample">
-              <img src="./assets/junie-card.jpg" alt="巨妮 Junie 中国为什么没有女英雄公开视频卡片" />
-              <div>
-                <span>Junie / 东方奇幻</span>
-                <h3>巨妮：中国为什么没有女英雄</h3>
-                <p>我用这个样本看 AI 影像怎样先建立世界再承接女英雄叙事。</p>
-                <a
-                  class="report-link"
-                  href="./assets/junie-ai-director-report.html"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  查看分析报告
-                </a>
-              </div>
-            </article>
-
-            <article class="director-sample">
-              <img src="./assets/didi-ok-card.jpg" alt="DiDi_OK 牌子概念寓言公开视频卡片" />
-              <div>
-                <span>DiDi_OK / 概念寓言</span>
-                <h3>DiDi_OK：牌子</h3>
-                <p>我用这个样本看 AI 影像怎样用一个规则抓住观众并服务主题表达。</p>
-                <a
-                  class="report-link"
-                  href="./assets/didi-ok-ai-director-report.html"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  查看分析报告
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="scene contact-scene" id="contact" data-section="Contact" data-scene="06">
-        <div class="scene-stage contact-stage">
-          <p class="scene-index">06 / 联系方式</p>
-          <div class="scene-copy">
-            <h2>感谢观看期待您的联系!</h2>
-            <p>
-              以下联系方式可以直接粘贴
-            </p>
-          </div>
-
-          <div class="contact-list" aria-label="联系方式">
-            <div class="contact-item">
-              <span class="contact-label">手机</span>
-              <span class="contact-value" id="phone">+86 19156234395</span>
-              <button class="copy-control" type="button" data-copy-target="phone" onclick="copyText('phone')">
-                复制
-              </button>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">微信</span>
-              <span class="contact-value" id="wechat">xq7707071</span>
-              <button class="copy-control" type="button" data-copy-target="wechat" onclick="copyText('wechat')">
-                复制
-              </button>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">邮箱</span>
-              <span class="contact-value" id="email">hu343434342022@163.com</span>
-              <button class="copy-control" type="button" data-copy-target="email" onclick="copyText('email')">
-                复制
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <script src="./script.js?v=20260810-film1"></script>
-  </body>
-</html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>周简  /  ZHOU JIAN Studio</title><link rel="stylesheet" href="projects.css"><link rel="stylesheet" href="front.css"><link rel="stylesheet" href="home.css"><link rel="stylesheet" href="opening.css"><link rel="stylesheet" href="profiles.css"><link rel="stylesheet" href="profile-type.css"><link rel="stylesheet" href="a1-fonts.css"><style>
+#development{background:#101e34;grid-template-columns:31% 1fr;gap:5vw}
+#development h2{font:400 clamp(19px,1.55vw,28px) "PingFang SC",sans-serif;color:#b5cbe5;align-self:start;letter-spacing:.12em;padding-top:.5em}
+.assessment h3{font:500 clamp(28px,3.05vw,64px)/1.52 "Songti SC",serif;letter-spacing:.025em}
+.assessment p{font-size:clamp(16px,1.3vw,24px);color:#c2d3e8;margin-top:1.1em}
+@media(max-width:760px){#development{grid-template-columns:1fr;gap:28px}.assessment h3{font-size:6.6vw}.assessment p{font-size:clamp(14px,4vw,20px)}}
+</style><link rel="stylesheet" href="site-type.css"><link rel="stylesheet" href="selections.css"><link rel="stylesheet" href="notes/notes.css"><link rel="stylesheet" href="cobalt.css"><link rel="stylesheet" href="notes/archive.css"><link rel="stylesheet" href="home-variants.css"></head>
+<body class="original" id="b"><div class="opening-pair"><div class="backdrop"><video id="background" muted playsinline webkit-playsinline loop preload="none" poster="assets/opening.jpg" aria-hidden="true" data-src="assets/hero-scroll.mp4"></video><button class="motion" hidden>暂停背景</button></div><div id="home">
+<header><a class="logo" href="#home"><i>Zhou Jian</i><span>Portfolio</span></a><button aria-expanded="false" id="menu">目录</button><nav><a href="#about">关于我</a><a href="#projects">作品集</a><a href="#journal">影视研究</a><a href="#development">开发评估</a><a href="#desks">制片统筹工作台</a><a href="#film">AI 视频</a><a href="#contact">自媒体精选</a></nav></header>
+<section class="titlepage" aria-label="个人作品集">
+<div class="lockup"><h1>周简</h1>
+<p>影视制片　·　内容开发　·　AI 影像实践</p>
+<div class="jump"><a href="#projects">查看作品集 ↓</a><a href="#film">观看短片 ↗</a></div></div>
+<a class="read" href="#about">关于我　↓</a></section></div><section id="about" class="profile-a ink" aria-labelledby="who"><div class="composition"><div class="plate"><div class="headshot"><img src="assets/jane.jpg" width="1060" height="1484" alt="周简"></div><div class="byname"><h2 id="who"><span class="cn">周简</span> <i>Zhou Jian</i></h2><p class="origin">安徽 · 00年</p></div></div><div class="story"><div class="bio-copy"><p>韩国成均馆大学影视专业背景，<nobr>累计观剧<span>5000+</span>，</nobr>长期关注国内外影视创作、内容开发及市场趋势。</p>
+<p>参与过院线电影、剧集开发、影视宣发及AI影视制作，具备一定的内容判断、跨文化视野与项目统筹能力。</p>
+<p>持续研究不同市场的创作规律与商业模式，<wbr><nobr>探索AI</nobr>技术在影视创作及制作流程中的实际应用</p></div><div class="jump"><a href="#projects">查看作品 ↓</a><a href="#contact">精选稿件 ↓</a></div></div></div></section></div><main><section id="projects"><div class="projectbar"><span>作品集</span><a href="#film-0">同行</a><a href="#film-1">爆水管</a><a href="#film-2">现偶剧集</a><a href="portfolio.pdf" target="_blank" rel="noopener">完整作品集 PDF ↗</a></div><div class="v4 sample" data-tone="b2" data-font="b" data-palette="b">
+<section id="film-0" class="chapter"><div class="landscape"><img src="assets/tongxing.jpg" class="photo" alt="《同行》静帧，树下的人望向远处"><div class="verse"><h2>同行</h2><p>周简　制片人、导演</p></div>
+<div class="chapterline"><span>独立短片</span><time>2024</time></div></div>
+<div class="journal"><div class="jobnote"><h3><strong>同行</strong><span>　/　制片人、导演</span></h3><p>原计划用 14 小时拍完 70 个分镜。我和团队用了 12 小时，完成了 12 页剧本的拍摄。</p><p>从七七和爷爷的关系出发，讲一个家庭面对阿尔茨海默病时，照护责任和个人愿望如何彼此牵动。</p></div>
+<figure><img src="layouts/together.jpg" alt="《同行》剧照，七七靠在爷爷肩上"><figcaption>《同行》　影片静帧</figcaption></figure></div></section><section id="film-1" class="chapter"><div class="landscape"><img src="assets/film-set.jpg" class="photo" alt="《爆水管》拍摄现场的灯光和布景"><div class="verse"><h2>爆水管</h2><p>周简　制片助理</p></div>
+<div class="chapterline"><span>院线电影 · 犯罪喜剧</span><time>2024.11 — 2025.02</time></div></div>
+<div class="journal"><div class="jobnote"><h3><strong>爆水管</strong><span>　/　制片助理</span></h3><p>我协助生活制片和现场制片，核对餐费、安排住宿，跟进片场的临时需求。拍摄计划有变动时，我也协助更新和归档大计划表、拍摄通告。</p><p class="cast">导演　周涤啡<br>主演　彭于晏、艾伦、周游、闫佩伦领衔主演。</p><p>东南亚小镇七年没出过案子，警局反倒要被撤了。为保住饭碗，警察于大海和同事决定自导自演一桩大案。谁知警局水管一爆，来的“水管工”竟是一伙盯上地下古墓的盗墓贼。</p></div>
+<figure><img src="layouts/monitor.jpg" alt="《爆水管》拍摄现场监视器"><figcaption>《爆水管》　拍摄现场</figcaption></figure></div></section><section id="film-2" class="chapter"><div class="landscape"><img src="assets/drama-art.jpg" class="photo" alt="现偶剧集概念图，两人在蓝色的城市街头牵手对望"><div class="verse"><h2>现偶剧集</h2><p>周简　制片</p></div>
+<div class="chapterline"><span>剧集开发</span><time>2025.04 — 2026.03</time></div></div>
+<div class="journal"><div class="jobnote"><h3><strong>现偶剧集</strong><span>　/　制片</span></h3><p>从故事大纲、人物小传到分集剧本，我跟进每一轮修改，核对人物关系、情节和项目定位。我也把会上讨论的意见整理成修改清单，按用途和接收对象管理版本。</p><p>这部都市情感剧以壁画修复和文物策展为职业背景。开发期间，我还参与了对标剧研究、视觉资料和选角资料的准备。</p></div>
+</div></section>
+</div></section><section id="journal"><link rel="stylesheet" href="journal/section.css"><div class="wrap"><h2>影视研究 <small>JOURNAL</small></h2><div class="edition"><a href="journal/campus.html"><img loading="lazy" src="journal/images/cover01.jpg" alt="《僵尸校园》群像海报"><div><small>01　/　韩国校园剧</small><h3>同一间教室，能拍出多少种故事？</h3><p>当升学、家庭和同窗关系遇上丧尸、科幻与动作喜剧，推动故事往前走的是什么？</p></div></a><div class="contents"><a href="journal/remakes.html"><img loading="lazy" src="journal/images/cover02.png" alt="韩版《我们的蓝调时光》群像照"><div><small>02　/　韩剧翻拍的本土化开发</small><h3>从澎湖到重庆，制片人要先判断什么？</h3></div></a><a href="journal/period.html"><img loading="lazy" src="journal/images/show-business.jpg" alt="《梦响年代》人物海报"><div><small>03　/　中韩年代剧</small><h3>年代剧还有没有市场？</h3></div></a><a href="journal/comedy.html"><img loading="lazy" src="journal/images/cover04.jpg" alt="《老友记》六人合影"><div><small>04　/　英美情景喜剧</small><h3>10 分钟与 20 分钟，笑点是怎么写出来的？</h3></div></a><a href="journal/hybrid.html"><img loading="lazy" src="journal/images/cover05.jpg" alt="《太平年》人物海报"><div><small>05　/　长剧制片</small><h3>实拍与 AI 混制，哪些决定必须在开拍前做？</h3></div></a><a href="journal/cooperation.html"><img loading="lazy" src="journal/images/cover06.webp" alt="《重组家庭》海报"><div><small>06　/　产业经营与跨国制片</small><h3>中韩影视合作的下一站，共同开发全球IP？</h3></div></a></div></div></div></section>
+<section class="area" id="development"><h2>开发评估</h2><article class="assessment"><h3>华语IP出海，<br>原版发行还是本土化改编？</h3><p>——《流俗地》韩国市场开发可行性评估</p><div class="jump"><a href="development/zh.html">中文阅读 ↗</a><a href="development/ko.html" lang="ko">한국어로 읽기 ↗</a></div></article><div class="editions"><figure><img loading="lazy" src="development/TTL_CN.jpg" alt="《流俗地》中国大陆版书封"><figcaption>中国大陆版</figcaption></figure><figure><img loading="lazy" src="development/TTL_ML.jpg" alt="《流俗地》马来西亚版书封"><figcaption>马来西亚版</figcaption></figure><figure><img loading="lazy" src="development/TTL_TW.jpg" alt="《流俗地》台湾地区版书封"><figcaption>台湾地区版</figcaption></figure></div></section>
+<section class="area" id="desks"><link rel="stylesheet" href="case.css">
+<div id="guide"><h2>简七制片统筹工作台</h2><p>从读剧本到收工，追踪每一场戏的变化。</p>
+<div class="tour"><div><div class="modules"></div><div aria-live="polite"><h3></h3><p></p></div></div>
+<div><button class="enlarge" aria-label="放大实操界面"><img loading="lazy"><span>放大 ↗</span></button><div class="picks"></div></div></div>
+<dialog><button>关闭 ×</button><div><img></div></dialog></div>
+<script src="guide.js"></script>
+<details id="example"><summary>《藏海传》模拟案例　/　现场调整与补拍</summary>
+<div id="case">
+<div class="case-meta"><span>简七制片统筹工作台　 /　《藏海传》</span><span>个人模拟练习　·　非原剧组通告或参拍经历</span></div>
+<h2>窗外的戏拍不了，客栈还能撤景吗？</h2>
+<p class="intro">第 3 集第 20 场，高明在客栈二楼望向街面。假设对街铺面临时改期，我会保留室内拍摄，把窗口视角单列补拍。房间拍完，这场戏也只能记为部分完成。</p>
+<div class="modes" role="group" aria-label="客栈日制片推演"><button>01　原通告</button><button>02　铺面改期</button><button>03　撤景复核</button></div>
+<div class="paperwork">
+<div class="call"><div class="bar"><h3 id="title"></h3><small id="tag"></small></div><div id="timeline"></div></div>
+<div class="handoff"><div class="bar"><h3>岗位确认</h3><button id="reset">重置</button></div><div id="checks"></div><div id="summary" aria-live="polite"></div><p id="decision"></p></div>
+</div>
+<div class="step"><span id="issue"></span><button id="next"></button></div>
+<details id="lookup"><summary>查分场与跨集用景　/　前三集 120 个场头</summary>
+<p>按 35 集稿本编排，以下只核对了前三集。蒯宅有 42 个场头，星斗府有 23 个，客栈只有 2 个。撤景前还要确认后续集数是否复用。</p>
+<div class="filter"><input type="search" aria-label="搜索场号或场景" placeholder="输入场号或场景" value="客栈"><button>客栈</button><button>蒯宅</button><button>星斗府</button><button>全部</button></div>
+<div id="results" aria-live="polite"></div><div id="scenes" tabindex="0"></div></details>
+</div>
+<details class="sourceplan"><summary>对照三日拍摄计划　/　古街 · 客栈 · 夜巷</summary>
+<section id="jq-schedule" aria-label="简七制片统筹工作台互动展示">
+<style>
+#jq-schedule{--line:#354863;--ice:#acd0fd;text-align:left;color:#f3f7ff;background:#091529;border:1px solid var(--line);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;margin:0 auto 36px;max-width:1240px;container-type:inline-size}
+#jq-schedule *{box-sizing:border-box}
+#jq-schedule .jq-head,#jq-schedule .jq-foot{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding:15px 3.5%;font-size:13px;color:#bed2ed;letter-spacing:.05em}
+#jq-schedule .jq-head{border-bottom:1px solid var(--line)}
+#jq-schedule .jq-body{padding:3.5%;display:grid;grid-template-columns:36fr 64fr;gap:4%}
+#jq-schedule .jq-tag{font:500 12px/1.6 ui-monospace,monospace;letter-spacing:.12em;color:var(--ice)}
+#jq-schedule .jq-title{font:500 clamp(24px,3.2cqw,38px)/1.35 "Songti SC",STSong,serif;color:white;margin:15px 0 12px}
+#jq-schedule p{font-size:15px;color:#c1d1e6;line-height:1.8;margin:0}
+#jq-schedule .jq-tabs{display:grid;margin-top:24px;border-top:1px solid var(--line)}
+#jq-schedule button{display:flex;align-items:center;justify-content:space-between;gap:8px;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:15px 12px;font:inherit;color:#c7d6ed;cursor:pointer;min-height:48px}
+#jq-schedule button span{font:13px ui-monospace,monospace;letter-spacing:.04em}
+#jq-schedule button:hover{background:#203959}
+#jq-schedule button[aria-pressed=true]{background:#b9d8ff;color:#0b213a;font-weight:600}
+#jq-schedule button:focus-visible{outline:3px solid #ffcd76;outline-offset:2px}
+#jq-schedule .jq-sheet{color:#142842;background:#f2f6fb;padding:5%;border-top:4px solid #97bcea;min-width:0}
+#jq-schedule .jq-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#446084;font:13px/1.6 ui-monospace,monospace}
+#jq-schedule .jq-sheet h4{font-weight:600;font-family:inherit;font-size:clamp(20px,2.2cqw,26px);line-height:1.45;margin:12px 0}
+#jq-schedule .jq-line{display:grid;grid-template-columns:7.2em 1fr;gap:10px;border-top:1px solid #cfdae7;padding:8px 0;font-size:14px;line-height:1.6}
+#jq-schedule .jq-line b{white-space:nowrap;font-weight:500;color:#365781;font-variant-numeric:tabular-nums}
+#jq-schedule .jq-note{padding:12px 14px;background:#e1ebf7;font-size:14px;margin-top:10px}
+#jq-schedule .jq-jobs{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}
+#jq-schedule .jq-job{padding:20px 10%;border-right:1px solid var(--line)}
+#jq-schedule .jq-job:last-child{border:0}
+#jq-schedule .jq-job b{display:block;font-weight:500;color:var(--ice);margin-bottom:6px}
+@container(max-width:760px){
+#jq-schedule .jq-body{display:block;padding:20px 5%}
+#jq-schedule .jq-head,#jq-schedule .jq-foot{padding:13px 5%}
+#jq-schedule .jq-tabs{grid-template-columns:repeat(3,1fr);margin:16px 0}
+#jq-schedule button{flex-direction:column;gap:3px;font-size:14px;padding:9px 2px}
+#jq-schedule button span{font-size:12px}
+#jq-schedule .jq-jobs{display:block}
+#jq-schedule .jq-job{padding:14px 5%;border-right:none;border-bottom:1px solid var(--line)}
+#jq-schedule .jq-line{grid-template-columns:7em 1fr;gap:5px;font-size:13px}
+}
+</style>
+<div class="jq-head"><span>周简　/　简七制片统筹工作台</span><span>《藏海传》　·　个人模拟练习</span></div>
+<div class="jq-body">
+<div><div class="jq-tag">PRODUCTION　/　3 DAYS　·　8 SCENES</div>
+<h3 class="jq-title">一扇窗，为什么要协调两处场地？</h3>
+<p>演员在客栈二楼看向街面。房间能用，窗外的街道却未必能同时开拍。我把这段戏拆成街面和室内两个工作段，分别安排进场、用餐和撤场。</p>
+<div class="jq-tabs" role="group" aria-label="切换模拟拍摄日">
+<button type="button" aria-pressed="false"><span>DAY 01</span>古街</button>
+<button type="button" aria-pressed="true"><span>DAY 02</span>客栈</button>
+<button type="button" aria-pressed="false"><span>DAY 03</span>夜巷</button>
+</div></div>
+<div class="jq-sheet" aria-live="polite" aria-atomic="true"></div>
+</div>
+<div class="jq-jobs" aria-live="polite"></div>
+<div class="jq-foot"><span>切换拍摄日，查看通告与三岗安排。</span><span>据第三集选场试排，非剧组通告或本人参拍经历。</span></div>
+<script>
+(()=>{
+const root=document.currentScript.parentElement;
+const days=[
+['古街外围 · 日外','03-22 / 03-11',
+[['07:00–08:00','核对城门朝向、街区边界和人流'],['08:00–10:00','拍城门空镜，留出行人通道'],['10:00–11:00','转至街市，复核背景陈设'],['11:00–12:00','分批用餐，群演分区候场'],['12:00–15:00','拍街市段落，核对空镜后撤场']],
+'两处景能否连拍，取决于器材车的通行时间。','先拍干净空镜，再调群演入画，减少清场次数。','查两点间装卸路线，确认沿街商户的营业时段。','群演和常驻人员分开报餐，按步行距离安排接驳。'],
+['客栈二楼与窗外街面','03-20 / 03-21',
+[['07:30–08:30','从窗口复核街面视线与机位'],['08:30–11:30','03-20　拍窗外街景，核对车马方向'],['11:30–12:30','两处分餐，街组核完素材后撤场'],['12:30–16:30','03-20　室内控光，拍换装和窗口反应'],['16:30–17:30','晚餐，复核妆造与日景光线'],['17:30–19:30','03-21　拍日内戏，核对素材后撤场']],
+'先试拍窗内外光线。日夜效果接不上，街面素材另排。','把同一场戏拆为两段，留好窗口视线和换装前后的参照。','同时核对二楼房间、对街铺面与街道的使用范围。','午餐分送两处。街组撤场后，按室内留组名单订晚餐。'],
+['客栈外连巷道 · 夜外','03-16 至 03-19',
+[['16:30–17:30','核对走位、妆造及上一日接戏照片'],['17:30–18:30','晚餐，布置灯光和收声点'],['18:30–20:30','03-16 / 17　拍巷道行进段落'],['20:30–22:30','03-18 / 19　接客栈门前段落'],['22:30–23:30','核对素材，撤灯清场，分批回程']],
+'按 23:30 撤清倒推，22:30 停机，给撤灯留足一小时。','按人物走向接回客栈，核对前一拍摄日的休息间隔。','复核夜间许可截止时间、邻里收声限制与撤灯路线。','另排夜班司机，准备夜餐，按部门收工顺序分批接送。']
+];
+const buttons=[...root.querySelectorAll('button')];
+function show(i){
+ const [title,scenes,slots,note,...jobs]=days[i];
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ root.querySelector('.jq-sheet').innerHTML='<div class="jq-meta"><span>A 组　/　第 '+(i+1)+' 日通告草案</span><span>'+scenes+'</span></div><h4>'+title+'</h4>'+slots.map(([t,s])=>'<div class="jq-line"><b>'+t+'</b><span>'+s+'</span></div>').join('')+'<div class="jq-note">'+note+'</div>';
+ root.querySelector('.jq-jobs').innerHTML=jobs.map((t,j)=>'<div class="jq-job"><b>'+['统筹','外联','生活制片'][j]+'</b><p>'+t+'</p></div>').join('');
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(1);
+})();
+</script>
+</section>
+</details><script src="case.js"></script></details><div class="line"><a href="script-agent-simulator/index.html">剧集开发与投资 Agent　<span>查看模拟案例 ↗</span></a></div></section>
+<section id="film"><div class="filmintro"><div><small>AI 视频　 /　 2026　 /　 01′53″</small><h2>晚风渐熟</h2></div><p>一部出道十周年纪录片，让制片人沈砚再次面对旧日恋人，也面对十年前没能说出口的回答。</p></div>
+<video controls playsinline preload="none" poster="assets/wanfeng-still-river-close.jpg" src="assets/wanfeng-jian-shu-film.mp4" aria-label="晚风渐熟成片"></video>
+<div class="filmnote"><h3>制作复盘</h3><p>我负责剧本开发、制片统筹、视觉资产、镜头生成、剪辑与交付。</p></div>
+<div class="review"><figure><img loading="lazy" src="assets/wanfeng-still-old-elevator.jpg" alt="剧本与时间线"><h3>剧本与时间线</h3><p>我用一段旧电梯录音和一场发布会，把十年前、五年前与当下的故事连在一起。</p></figure><figure><img loading="lazy" src="assets/wanfeng-still-modern-elevator.jpg" alt="镜头测试"><h3>镜头测试</h3><p>我先测试电梯里的双人调度和镜面反射，再用人物与服装参考图，核对换机位后的造型。</p></figure><figure><img loading="lazy" src="assets/wanfeng-still-screening-room.jpg" alt="剪辑与交付"><h3>剪辑与交付</h3><p>逐镜检查表演和动作能否接上，替换不连贯的镜头，再完成对白、环境声、字幕和 4K 输出。</p></figure></div></section>
+<footer id="contact"><div class="redhead"><h2>自媒体精选</h2><a href="https://www.xiaohongshu.com/user/profile/595266535e87e77684d3e575" target="_blank" rel="noopener noreferrer">七七的奇妙世界 ↗</a></div><h1>Jane’s<img src="notes/reel.svg" alt=""> Archive</h1><div class="note-switch" role="group" aria-label="稿件分页"><button aria-pressed="true">01　剧集安利视频</button><button aria-pressed="false">02　影视观察</button><button aria-pressed="false">03　剧集台词安利</button></div><div class="reels pinned">
+<article><a class="posterlink" href="https://www.xiaohongshu.com/explore/6aba4f0e000000000a026066" target="_blank" rel="noopener noreferrer" aria-label="在小红书观看假期，必看的6部高分悬疑剧！"><img src="notes/suspense-cover.jpg" alt="假期，必看的6部高分悬疑剧！"><span>▶</span></a><div><small>本人出镜　/　悬疑剧单</small><h3>假期，必看的<wbr><nobr>6部</nobr>高分悬疑剧！</h3><p>《地狱占星师》《巴比伦柏林》《零零零》《极地恶灵》《狂医魔徒》《利器》</p><div class="watch"><a href="https://www.xiaohongshu.com/explore/6aba4f0e000000000a026066" target="_blank" rel="noopener noreferrer">小红书观看 ↗</a><button class="playhere">站内播放</button><dialog class="movie"><button aria-label="关闭">关闭 ×</button><video controls playsinline preload="none" poster="notes/suspense-cover.jpg" src="notes/suspense.mp4"></video></dialog></div></div></article><article><a class="posterlink" href="https://www.xiaohongshu.com/explore/6ab520fa000000001303dfee" target="_blank" rel="noopener noreferrer" aria-label="在小红书观看没耐心的人，这8部剧你一定能看完"><img src="notes/slow.jpg" alt="没耐心的人，这8部剧你一定能看完"><span>▶</span></a><div><small>本人出镜　/　慢节奏剧单</small><h3>没耐心的人，<wbr>这<nobr>8部剧</nobr>你一定能看完</h3><p>这8部是我为了重拾专注力，反复刷的慢节奏高分好剧。不急着结局，过程本身就足够好看。</p><div class="watch"><a href="https://www.xiaohongshu.com/explore/6ab520fa000000001303dfee" target="_blank" rel="noopener noreferrer">小红书观看 ↗</a></div></div></article></div><div class="reels recent" hidden><article><button class="open-note" aria-haspopup="dialog"><img class="feature" loading="lazy" src="notes/life.png" alt="女性群像"><small>女性群像　·　589 赞</small><span>《此刻的生活》这五个女人，你最不想成为谁？</span></button><dialog aria-label="《此刻的生活》这五个女人，你最不想成为谁？"><div class="note-tools"><a href="https://www.xiaohongshu.com/user/profile/595266535e87e77684d3e575/6b111dca000000001b029a83" target="_blank" rel="noopener noreferrer">小红书原帖 ↗</a><button aria-label="关闭">关闭 ×</button></div><div class="new-images"><h3>《此刻的生活》这五个女人，你最不想成为谁？</h3><small>589 赞　·　2026-12-22 记录</small><img loading="lazy" src="notes/life.png" alt="女性群像配图"></div></dialog></article><article><button class="open-note" aria-haspopup="dialog"><img class="feature" loading="lazy" src="notes/cu5.jpg" alt="《库比蒂诺》"><small>《库比蒂诺》　·　537 赞</small><span>傲骨贤妻主创新作，把硅谷科技圈告上了法庭</span></button><dialog aria-label="傲骨贤妻主创新作，把硅谷科技圈告上了法庭"><div class="note-tools"><a href="https://www.xiaohongshu.com/user/profile/595266535e87e77684d3e575/6b0e5f990000000029027892" target="_blank" rel="noopener noreferrer">小红书原帖 ↗</a><button aria-label="关闭">关闭 ×</button></div><div class="new-images"><h3>傲骨贤妻主创新作，把硅谷科技圈告上了法庭</h3><small>537 赞　·　2026-12-22 记录</small><img loading="lazy" src="notes/cu5.jpg" alt="《库比蒂诺》配图"><img loading="lazy" src="notes/cu6.jpg" alt="《库比蒂诺》配图"></div></dialog></article><article><button class="open-note" aria-haspopup="dialog"><img class="feature" loading="lazy" src="notes/ramsey.webp" alt="琼贝妮·拉姆齐案"><small>琼贝妮·拉姆齐案　·　3042 赞</small><span>当全美都在猜测谁杀了这个6岁女童星🎬</span></button><dialog aria-label="当全美都在猜测谁杀了这个6岁女童星🎬"><div class="note-tools"><a href="https://www.xiaohongshu.com/user/profile/595266535e87e77684d3e575/6b18eea4000000000f02bd7c" target="_blank" rel="noopener noreferrer">小红书原帖 ↗</a><button aria-label="关闭">关闭 ×</button></div><div class="new-images"><h3>当全美都在猜测谁杀了这个6岁女童星🎬</h3><small>3042 赞　·　2026-12-22 记录</small><img loading="lazy" src="notes/ramsey.webp" alt="琼贝妮·拉姆齐案配图"><img loading="lazy" src="notes/case.jpg" alt="琼贝妮·拉姆齐案配图"></div></dialog></article></div><div class="reels" hidden><article><button class="open-note" aria-haspopup="dialog"><div class="pairshot"><img loading="lazy" src="notes/office1.jpg" alt="《中头奖还是要上班》台词截图 1"><img loading="lazy" src="notes/office5.jpg" alt="《中头奖还是要上班》台词截图 5"></div><small>《中头奖还是要上班》　/　7 张截图</small><span>小韩的编剧是真上过班</span></button>
+ <dialog aria-labelledby="title-office"><div class="note-tools"><a href="https://www.xiaohongshu.com/user/profile/595266535e87e77684d3e575/6aaa776a000000000b0364cd" rel="noopener noreferrer" target="_blank">小红书原帖 ↗</a><button aria-label="关闭">关闭 ×</button></div>
+ <div class="spread-red"><div><img loading="lazy" src="notes/office1.jpg" alt="《中头奖还是要上班》台词截图 1"><img loading="lazy" src="notes/office2.jpg" alt="《中头奖还是要上班》台词截图 2"><img loading="lazy" src="notes/office3.jpg" alt="《中头奖还是要上班》台词截图 3"><img loading="lazy" src="notes/office4.jpg" alt="《中头奖还是要上班》台词截图 4"><img loading="lazy" src="notes/office5.jpg" alt="《中头奖还是要上班》台词截图 5"><img loading="lazy" src="notes/office6.jpg" alt="《中头奖还是要上班》台词截图 6"><img loading="lazy" src="notes/office7.jpg" alt="《中头奖还是要上班》台词截图 7"></div><div><h3 id="title-office">小韩的编剧是真上过班</h3><small>1.6万 赞　·　2026-10-22 记录</small><p>出生在不富裕也不贫穷的家庭，相信只要努力就能往上爬。</p><p>于是拼命读书，考更好的大学，找更好的工作。</p><p>进入大公司，最早上班，最后下班。</p><p>三年升为代理，又过三年当上组长。听起来每一步都没走错。</p><p>可工作这么多年，他换来了一间单间公寓、轻微脂肪肝、干眼症，还有快要突出的腰椎间盘。</p><p>他终于发问： 如果我再努力一点，生活会变得好一点吗？ 我是为了什么才拼命生活的？ 又是从何时起，不再拼命生活的？ 什么时候不再生气的? 升职、稳定、体面都是真的。</p><p>疲惫、麻木和不甘，也是真的。</p></div></div></dialog></article><article><button class="open-note" aria-haspopup="dialog"><div class="pairshot"><img loading="lazy" src="notes/scene1.jpg" alt="《不是你的恋爱》台词截图 1"><img loading="lazy" src="notes/scene2.jpg" alt="《不是你的恋爱》台词截图 2"></div><small>《不是你的恋爱》　/　5 张截图</small><span>教科书级别的分手戏诞生了</span></button>
+ <dialog aria-labelledby="title-scene"><div class="note-tools"><a href="https://www.xiaohongshu.com/user/profile/595266535e87e77684d3e575/6aaca9bf0000000011036629" rel="noopener noreferrer" target="_blank">小红书原帖 ↗</a><button aria-label="关闭">关闭 ×</button></div>
+ <div class="spread-red"><div><img loading="lazy" src="notes/scene1.jpg" alt="《不是你的恋爱》台词截图 1"><img loading="lazy" src="notes/scene2.jpg" alt="《不是你的恋爱》台词截图 2"><img loading="lazy" src="notes/scene3.jpg" alt="《不是你的恋爱》台词截图 3"><img loading="lazy" src="notes/scene4.jpg" alt="《不是你的恋爱》台词截图 4"><img loading="lazy" src="notes/scene5.jpg" alt="《不是你的恋爱》台词截图 5"></div><div><h3 id="title-scene">教科书级别的分手戏诞生了</h3><small>561 赞　·　2026-10-22 记录</small><p>好的分手戏 不需要坏人 它只是承认 爱还在 也可能已经不够让两个人继续走下去了</p></div></div></dialog></article></div><div class="redend"><small>点击画面查看详情</small><a class="to-start" href="#projects">返回作品集 ↗</a></div></footer>
+<script>
+(()=>{const tabs=document.querySelectorAll('.note-switch button'),groups=document.querySelectorAll('#contact .reels');
+const pin=document.querySelector('.pinned video'),movie=pin.closest('dialog');
+document.querySelector('.playhere').onclick=()=>{movie.showModal();pin.play().catch(()=>{})};
+movie.querySelector('button').onclick=()=>movie.close();
+movie.onclose=()=>pin.pause();
+function choose(i){
+ if(i!==0)pin.pause();
+ groups.forEach((g,j)=>{g.hidden=j!==i;tabs[j].setAttribute('aria-pressed',String(j===i))});
+ document.querySelector('.redend small').hidden=i===0;
+}
+tabs.forEach((tab,i)=>tab.onclick=()=>choose(i));
+choose(0);
+})();
+document.querySelectorAll('.open-note').forEach(b=>{const d=b.nextElementSibling;b.onclick=()=>{d.showModal();d.scrollTop=0};d.querySelector('button').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}})</script></main>
+<script>
+const q=s=>document.querySelector(s);
+q('#menu').onclick=()=>{q('#menu').setAttribute('aria-expanded',q('nav').classList.toggle('open'))};
+q('nav').onclick=()=>{q('nav').classList.remove('open');q('#menu').setAttribute('aria-expanded','false')};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){q("nav").classList.remove("open");q("#menu").setAttribute("aria-expanded","false")}});
+const video=q("#background");
+if(video){
+  const btn=q('.motion'), motion=matchMedia('(prefers-reduced-motion: reduce)');
+  let enabled=!motion.matches&&!navigator.connection?.saveData, visible=true;
+  const label=()=>{btn.classList.toggle('paused',video.paused);btn.textContent=video.paused?'播放背景':'暂停背景'};
+  function sync(){
+    if(enabled&&visible&&!document.hidden){
+      if(!video.hasAttribute('src'))video.src=video.dataset.src;
+      video.muted=true;video.play().catch(label);
+    } else video.pause();
+  }
+  btn.hidden=false;label();
+  video.onplay=video.onpause=label;
+  btn.onclick=()=>{enabled=video.paused;sync()};
+  motion.addEventListener?.('change',e=>{enabled=!e.matches;sync()});
+  document.addEventListener('visibilitychange',sync);
+  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{visible=entry.intersectionRatio>=0.2;sync()},{threshold:[0,0.2]}).observe(video);
+  else sync();
+}
+</script></body></html>

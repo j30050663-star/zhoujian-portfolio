@@ -6,18 +6,16 @@
     <title>剧集开发与投资判断 Agent / 模拟工作台 | 周简</title>
     <meta
       name="description"
-      content="周简的剧集开发与投资判断 Agent 公开模拟工作台。"
+      content="周简的剧集与电影项目开发及投资判断 Agent 公开模拟工作台。"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../production-desk/production.css">
   </head>
-  <body>
+  <body class="sim-production">
     <main class="sim-shell">
       <header class="topbar">
-        <div class="topbar-path">02 / 剧集开发 Agent / 模拟工作台</div>
-        <nav class="topbar-links" aria-label="页面导航">
-          <a href="../index.html">返回首页</a>
-          <a href="../index.html#lab">返回 Agent 正文介绍</a>
-        </nav>
+        <div class="topbar-path">ZHOU JIAN STUDIO　/　PRODUCTION</div>
+        <nav class="topbar-links"><a href="../index.html#desks">← 返回制片统筹工作台</a></nav>
         <div class="topbar-title">
           <span>周简AI作品集</span>
           <strong>系统模块页</strong>
@@ -26,32 +24,47 @@
 
       <section class="workspace-header" aria-label="工作台说明">
         <div>
-          <p class="eyebrow">02 / 剧集开发 Agent / 模拟工作台</p>
-          <h1>剧集开发与投资判断 Agent</h1>
+          <p class="eyebrow">项目评估模拟器</p>
+          <h1>剧集开发与项目评估</h1>
           <div class="hero-tags" aria-label="页面标签">
             <span>公开模拟版</span>
             <span>样例数据</span>
-            <span>项目判断输入面板</span>
+            <span>长剧与电影双模式</span>
           </div>
         </div>
         <p>
-          本页展示一个面向剧集公司内部决策的公开演示版本。它以项目材料为起点，模拟完成阶段识别、审读任务配置、风险排序、六类评委判断与报告生成。当前样例取自已有原创测试样本《静默车间》和《雪夜驿书》，页面只呈现项目概况与模拟结果，不展示完整剧本正文。
+          选择《静默车间》或《雪夜驿书》，试着从长剧或电影的角度审读。先看人物为什么行动，再判断哪些疑点会影响立项，哪些可以留给下一稿。报告使用预设样例，只展示项目概况和评估结果。
         </p>
       </section>
 
-      <section class="workbench" aria-label="剧集开发 Agent 模拟器">
+      <section class="workbench" aria-label="剧集开发与投资判断 Agent 模拟器">
         <aside class="panel input-panel" aria-label="左侧输入面板">
           <div class="panel-heading">
             <span>01 / 项目输入</span>
             <h2>项目输入</h2>
           </div>
 
+          <div class="format-control" aria-label="选择作品形态">
+            <span>作品形态</span>
+            <div class="format-switch">
+              <button class="format-tab is-active" type="button" data-mode="series">
+                精品长剧
+              </button>
+              <button class="format-tab" type="button" data-mode="film">
+                电影项目
+              </button>
+            </div>
+          </div>
+
           <div class="sample-switch" aria-label="选择样例项目">
-            <button class="sample-tab is-active" type="button" data-sample="jingmo">
+            <button class="sample-tab is-active" type="button" data-mode-sample="series" data-sample="jingmo">
               静默车间
             </button>
-            <button class="sample-tab" type="button" data-sample="xueye">
+            <button class="sample-tab" type="button" data-mode-sample="series" data-sample="xueye">
               雪夜驿书
+            </button>
+            <button class="sample-tab" type="button" data-mode-sample="film" data-sample="jingmoFilm" hidden>
+              静默车间 · 电影开发
             </button>
           </div>
 
@@ -101,12 +114,7 @@
 
           <section class="task-box" aria-label="分析任务选择">
             <h3>02 / 分析任务</h3>
-            <label><input type="checkbox" value="小说采买评估" checked />小说采买评估</label>
-            <label><input type="checkbox" value="剧本审读" checked />剧本审读</label>
-            <label><input type="checkbox" value="多评委判断" checked />多评委判断</label>
-            <label><input type="checkbox" value="市场与平台参考" checked />市场与平台参考</label>
-            <label><input type="checkbox" value="大女主专项判断" checked />大女主专项判断</label>
-            <label><input type="checkbox" value="投资风险判断" checked />投资风险判断</label>
+            <div class="task-options" id="task-options"></div>
           </section>
 
           <button class="primary-button" id="run-analysis" type="button">
@@ -169,7 +177,7 @@
             <h2>六类视角判断</h2>
           </div>
           <div class="reviewer-intro">
-            <p>
+            <p id="reviewer-intro-copy">
               该区域展示六类判断视角在同一项目上的模拟分歧：内容、长剧结构、观众、市场、平台与制作投资。分数只用于公开演示，不代表私有版真实评估规则。
             </p>
           </div>

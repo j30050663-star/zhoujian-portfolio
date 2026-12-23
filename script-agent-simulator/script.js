@@ -1,19 +1,22 @@
 const data = window.scriptAgentMockData;
 
 const state = {
+  activeMode: "series",
   activeSample: "jingmo",
   hasRun: false,
   reportMarkdown: "",
   versions: [...data.versionHistory],
+  drafts: {},
 };
 
 const elements = {
+  formatTabs: [...document.querySelectorAll(".format-tab")],
   sampleTabs: [...document.querySelectorAll(".sample-tab")],
   title: document.getElementById("project-title"),
   type: document.getElementById("project-type"),
   stage: document.getElementById("project-stage"),
   brief: document.getElementById("project-brief"),
-  tasks: [...document.querySelectorAll(".task-box input[type='checkbox']")],
+  taskOptions: document.getElementById("task-options"),
   mockUpload: document.getElementById("mock-upload"),
   uploadHint: document.getElementById("upload-hint"),
   runAnalysis: document.getElementById("run-analysis"),
@@ -22,6 +25,7 @@ const elements = {
   progressBar: document.getElementById("progress-bar"),
   progressList: document.getElementById("progress-list"),
   reviewerGrid: document.getElementById("reviewer-grid"),
+  reviewerIntro: document.getElementById("reviewer-intro-copy"),
   reportOutput: document.getElementById("report-output"),
   copyReport: document.getElementById("copy-report"),
   downloadMd: document.getElementById("download-md"),
@@ -30,8 +34,13 @@ const elements = {
   versionHistory: document.getElementById("version-history"),
 };
 
+function activeConfig() {
+  return data.modeConfig[state.activeMode];
+}
+
 function activeSample() {
-  return data.samples[state.activeSample];
+  const collection = state.activeMode === "film" ? data.filmSamples : data.samples;
+  return collection[state.activeSample];
 }
 
 function escapeHtml(value) {
@@ -44,9 +53,87 @@ function escapeHtml(value) {
 }
 
 function selectedTasks() {
-  return elements.tasks
+  return [...elements.taskOptions.querySelectorAll("input[type='checkbox']")]
     .filter((item) => item.checked)
     .map((item) => item.value);
+}
+
+function ensureSelectValue(select, value) {
+  if (![...select.options].some((option) => option.value === value)) {
+    select.add(new Option(value, value));
+  }
+  select.value = value;
+}
+
+function renderModeControls() {
+  const config = activeConfig();
+
+  elements.formatTabs.forEach((tab) => {
+    const isActive = tab.dataset.mode === state.activeMode;
+    tab.classList.toggle("is-active", isActive);
+    tab.setAttribute("aria-pressed", String(isActive));
+  });
+
+  elements.sampleTabs.forEach((tab) => {
+    const isCurrentMode = tab.dataset.modeSample === state.activeMode;
+    tab.hidden = !isCurrentMode;
+    tab.classList.toggle("is-active", isCurrentMode && tab.dataset.sample === state.activeSample);
+  });
+
+  elements.stage.innerHTML = config.stages
+    .map((stage) => `<option value="${escapeHtml(stage)}">${escapeHtml(stage)}</option>`)
+    .join("");
+
+  elements.taskOptions.innerHTML = config.tasks
+    .map(
+      (task) => `<label><input type="checkbox" value="${escapeHtml(task)}" checked />${escapeHtml(task)}</label>`,
+    )
+    .join("");
+
+  elements.reviewerIntro.textContent = config.reviewerIntro;
+}
+
+function saveDraft() {
+  if (!elements.title.value && !elements.brief.value) return;
+  state.drafts[state.activeMode] = {
+    title: elements.title.value,
+    type: elements.type.value,
+    stage: elements.stage.value,
+    brief: elements.brief.value,
+    sampleKey: state.activeSample,
+  };
+}
+
+function setMode(modeKey) {
+  if (!data.modeConfig[modeKey] || modeKey === state.activeMode) return;
+
+  saveDraft();
+  state.activeMode = modeKey;
+  const config = activeConfig();
+  const draft = state.drafts[modeKey];
+  state.activeSample = draft?.sampleKey || config.sampleKeys[0];
+  renderModeControls();
+
+  if (draft) {
+    elements.title.value = draft.title;
+    ensureSelectValue(elements.type, draft.type);
+    ensureSelectValue(elements.stage, draft.stage);
+    elements.brief.value = draft.brief;
+    resetAnalysisState();
+    renderReviewers();
+    renderReportPlaceholder(activeSample());
+  } else {
+    applySample(state.activeSample);
+  }
+}
+
+function resetAnalysisState() {
+  elements.currentSample.textContent = `《${elements.title.value || activeSample().title}》`;
+  elements.runStatus.textContent = "等待启动";
+  elements.progressBar.style.width = "0%";
+  state.hasRun = false;
+  state.reportMarkdown = "";
+  renderProgress(0);
 }
 
 function applySample(sampleKey) {
@@ -54,26 +141,24 @@ function applySample(sampleKey) {
   const sample = activeSample();
 
   elements.sampleTabs.forEach((tab) => {
-    tab.classList.toggle("is-active", tab.dataset.sample === sampleKey);
+    tab.classList.toggle(
+      "is-active",
+      tab.dataset.modeSample === state.activeMode && tab.dataset.sample === sampleKey,
+    );
   });
 
   elements.title.value = sample.title;
-  elements.type.value = sample.type;
-  elements.stage.value = sample.stage;
+  ensureSelectValue(elements.type, sample.type);
+  ensureSelectValue(elements.stage, sample.stage);
   elements.brief.value = sample.brief;
-  elements.currentSample.textContent = `《${sample.title}》`;
-  elements.runStatus.textContent = "等待启动";
-  elements.progressBar.style.width = "0%";
-  state.hasRun = false;
-  state.reportMarkdown = "";
+  resetAnalysisState();
 
-  renderProgress(0);
   renderReviewers();
   renderReportPlaceholder(sample);
 }
 
 function renderProgress(doneCount) {
-  elements.progressList.innerHTML = data.steps
+  elements.progressList.innerHTML = activeConfig().steps
     .map((step, index) => {
       const isDone = index < doneCount;
       const isActive = index === doneCount;
@@ -117,6 +202,9 @@ function renderVersionHistory() {
 function getReportData() {
   const sample = activeSample();
   return {
+    mode: state.activeMode,
+    modeLabel: activeConfig().label,
+    reportTitle: activeConfig().reportTitle,
     title: elements.title.value.trim() || sample.title,
     type: elements.type.value,
     stage: elements.stage.value,
@@ -152,7 +240,7 @@ function buildReportHtml() {
   const report = getReportData();
   return `
     <div class="report-meta">
-      <span>公开样例报告</span>
+      <span>${escapeHtml(report.modeLabel)} / 公开样例报告</span>
       <strong>《${escapeHtml(report.title)}》</strong>
       <p>${escapeHtml(report.type)} / ${escapeHtml(report.stage)}</p>
     </div>
@@ -177,8 +265,9 @@ function buildReportMarkdown() {
     )
     .join("\n\n");
 
-  return `# 《${report.title}》剧集开发与投资判断 Agent 公开样例报告
+  return `# 《${report.title}》${report.reportTitle}
 
+作品形态：${report.modeLabel}
 项目类型：${report.type}
 项目阶段：${report.stage}
 分析任务：${report.tasks.join("、") || "未选择"}
@@ -218,11 +307,11 @@ async function runMockAnalysis() {
   elements.runStatus.textContent = "正在模拟分析";
   elements.reportOutput.innerHTML = `<p class="empty-state">正在读取材料并整理报告...</p>`;
 
-  // TODO: replace mock data with real API call
-  for (let index = 0; index <= data.steps.length; index += 1) {
+  const steps = activeConfig().steps;
+  for (let index = 0; index <= steps.length; index += 1) {
     renderProgress(index);
-    elements.progressBar.style.width = `${(index / data.steps.length) * 100}%`;
-    if (index < data.steps.length) {
+    elements.progressBar.style.width = `${(index / steps.length) * 100}%`;
+    if (index < steps.length) {
       await new Promise((resolve) => setTimeout(resolve, 460));
     }
   }
@@ -234,12 +323,15 @@ async function runMockAnalysis() {
   elements.runAnalysis.disabled = false;
 }
 
+elements.formatTabs.forEach((tab) => {
+  tab.addEventListener("click", () => setMode(tab.dataset.mode));
+});
+
 elements.sampleTabs.forEach((tab) => {
   tab.addEventListener("click", () => applySample(tab.dataset.sample));
 });
 
 elements.mockUpload.addEventListener("click", () => {
-  // TODO: connect file upload service
   elements.uploadHint.textContent = "公开展示版只保留上传入口，不读取文件。";
 });
 
@@ -258,16 +350,15 @@ elements.downloadMd.addEventListener("click", async () => {
     await runMockAnalysis();
   }
   const title = getReportData().title.replace(/[\\/:*?"<>|]/g, "");
-  downloadText(`${title}-公开样例报告.md`, state.reportMarkdown);
+  downloadText(`${title}-${activeConfig().label}公开样例报告.md`, state.reportMarkdown);
 });
 
 elements.saveVersion.addEventListener("click", () => {
-  // TODO: connect version history database
   const now = new Date();
   const title = getReportData().title;
   state.versions.unshift({
     time: now.toLocaleString("zh-CN", { hour12: false }),
-    event: `保存《${title}》公开样例报告`,
+    event: `保存《${title}》${activeConfig().label}公开样例报告`,
     owner: "本页模拟",
   });
   elements.versionStatus.textContent = "已保存到页面临时记录";
@@ -275,4 +366,5 @@ elements.saveVersion.addEventListener("click", () => {
 });
 
 renderVersionHistory();
+renderModeControls();
 applySample("jingmo");

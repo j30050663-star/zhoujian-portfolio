@@ -1,0 +1,69 @@
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.opening-pair{position:relative;isolation:isolate;background:#040c18;--screen:max(100svh,470px)}
+.backdrop{position:sticky;top:0;height:var(--screen);margin-bottom:calc(-1 * var(--screen));pointer-events:none}
+.backdrop video{height:100%;width:100%;max-height:none;object-fit:cover}
+.backdrop:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#030a16e8,#06101e98 36%,#09142524 69%),linear-gradient(#030a17bd,transparent 24%,transparent 70%,#030c1ae0)}
+.backdrop .motion{z-index:1;bottom:4vh;right:6vw;pointer-events:auto;color:white;padding:8px 0}
+#home{background:transparent;position:relative;height:var(--screen);pointer-events:none}
+#home header{position:absolute;inset:0 0 auto;height:84px;pointer-events:auto}
+#home nav{gap:2vw}
+.titlepage{height:100%;display:flex;align-items:center;padding:0 6%;color:#fffaf1}
+.titlepage small{font:500 clamp(11px,.95vw,16px) Arial,sans-serif;color:#edd7ad;letter-spacing:.13em}
+.titlepage h1,#who{font:500 clamp(68px,6.6vw,128px)/1.2 var(--serif);letter-spacing:.04em;margin:15px 0 6px}
+.titlepage i,#who i{font:italic 400 .56em/1 Georgia,serif;letter-spacing:-.05em;white-space:nowrap}
+.titlepage p{font-size:clamp(17px,1.52vw,26px);letter-spacing:.045em}
+.jump{display:flex;gap:34px;margin-top:38px;font-size:15px}
+.jump a{padding:4px 0;border-bottom:1px solid currentColor;pointer-events:auto}
+.jump a+a{border-color:transparent}
+.read{position:absolute;bottom:4vh;left:6vw;pointer-events:auto;padding:8px 0;font-size:14px}
+#about{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;color:#f4f6fc}
+#who{font-size:clamp(42px,4vw,78px);margin:0}
+#who i{color:#c2d6ef;margin-left:6px}
+.headshot{background:#e3e9ef}
+.headshot img{height:auto;mix-blend-mode:multiply}
+.bio-copy{font-size:clamp(17px,1.32vw,24px);line-height:2.02;letter-spacing:.018em;text-align:justify}
+.bio-copy p+p{margin-top:1em}
+.bio-copy span{white-space:nowrap;margin:0 .2em;font-family:Georgia,serif;font-size:1.13em}
+.continuous{background:linear-gradient(90deg,#030e20f5,#041025be 49%,#08112930);padding:90px 8%;pointer-events:none}
+#about.continuous{justify-content:flex-start}
+.letter{width:min(48vw,720px);pointer-events:auto}
+.sign{display:flex;align-items:center;gap:34px;margin-bottom:36px}
+.sign .headshot{width:clamp(108px,9vw,162px)}
+.sign i{display:block;margin:12px 0 0!important;font-size:.66em!important}
+.river{background:linear-gradient(90deg,#020c21f5 3%,#061735df 44%,#07183966 86%),linear-gradient(0deg,#061329,transparent 55%),url(assets/wanfeng-still-river-wide.jpg) center/cover;gap:10vw;padding:8vw 7%}
+.river .headshot{width:min(22vw,340px);background:#cbd9e8}
+.page-text{width:min(47vw,740px)}
+.page-text .bio-copy{margin-top:34px}
+#about.lake{flex-direction:column;background:#dce8ee;color:#122940;justify-content:flex-start}
+.lake-view{background:linear-gradient(0deg,#0d345f50,#698ead20),url(assets/tongxing.jpg) center 62%/cover,#6896bf;background-blend-mode:normal,luminosity,normal;width:100%;height:clamp(220px,36svh,490px)}
+.spread{display:grid;grid-template-columns:auto 1fr;gap:10vw;width:min(78vw,1290px);padding:clamp(36px,6vh,86px) 0 70px}
+.spread .headshot{width:min(16vw,263px);margin-top:calc(-12vh - 3vw);margin-bottom:25px;background:#f7f9fa}
+.spread #who{font-size:clamp(33px,3vw,55px)}
+.spread #who i{display:block;margin:10px 0;color:#486581;font-size:.74em}
+.spread a:hover{color:#235e92}
+@media(max-width:940px){#home nav{gap:0}.letter{width:65vw}.spread{gap:7vw;width:86vw}.river{gap:6vw}.page-text{width:54vw}}
+@media(max-width:760px){
+#home header{height:68px}.backdrop video{object-position:60% center}
+.backdrop:after{background:linear-gradient(#041020a6,transparent 24%,#04102322 40%,#041020cf 68%,#030c1af2)}
+.titlepage{align-items:flex-end;padding-bottom:17svh}
+.titlepage h1{font-size:13vw;margin-top:10px}
+.titlepage small{font-size:10px}.titlepage p{font-size:3.65vw}
+.jump{margin-top:24px;font-size:14px}.read,.backdrop .motion{bottom:18px}
+#who{font-size:36px}
+.bio-copy{font-size:16px;line-height:1.9}
+.continuous,.river{padding:65px 7% 84px}
+.continuous{background:#041128c9}
+.letter,.page-text{width:100%}
+.sign{gap:24px;margin-bottom:27px}.sign .headshot{width:28vw}
+.river{flex-direction:column-reverse;gap:24px;background-position:60% center}
+.river .headshot{width:35vw;align-self:flex-start}
+.river #who i{font-size:23px}.page-text .bio-copy{margin-top:20px}
+.lake-view{height:27svh;min-height:170px}
+.spread{display:block;padding:0 0 52px}
+.spread>div:first-child{display:flex;align-items:end;gap:25px;margin:0 0 26px}
+.spread .headshot{width:31vw;margin:-12vw 0 0}
+.spread #who{font-size:32px}.spread #who i{margin-bottom:0}
+}
+@media(min-width:761px){.bio-copy p{text-align:left;text-wrap:balance}}
+#about.continuous{background:linear-gradient(90deg,#030e20f5,#041025be 49%,#08112930)}
+@media(max-width:760px){#about.continuous{background:linear-gradient(0deg,transparent,#041128db 10%,#041128c9)}}

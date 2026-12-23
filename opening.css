@@ -1,0 +1,55 @@
+#home{background:var(--mid)}
+#home .hero{align-items:center;min-height:clamp(510px,78svh,920px);overflow:hidden;background:var(--mid)}
+#home .wrap{margin:auto;position:relative}
+#home .hero:after{background:linear-gradient(90deg,#050d1dfa,#050d1d88 43%,#111f3033 70%,#050d1d),linear-gradient(0deg,#050d1d,transparent 32%,#06122a22)}
+.hero video{object-position:90% center;width:84%}
+.portrait{position:absolute;bottom:0;right:1%;height:96%;aspect-ratio:5/7;isolation:isolate;background:radial-gradient(ellipse 50% 54% at 50% 37%,#eff3f8 19%,#aabccc 54%,#53667b 80%,#14243a);mask-image:radial-gradient(ellipse 50% 62% at 50% 47%,black 57%,transparent 100%)}
+.portrait img{height:100%;mix-blend-mode:darken}
+.hero em{color:#e4eaf2}
+.skills{display:flex;align-items:center;margin-top:22px;font-size:clamp(16px,1.43vw,24px);letter-spacing:.05em}
+.skills span+span:before{content:"";display:inline-block;height:.8em;border-left:1px solid #aebed2;margin:0 1em}
+.hero .actions{margin-top:48px;gap:34px}
+.actions a{padding-bottom:4px;border-bottom:1px solid #b4c4da}
+#desks #guide h2{margin:0 0 8px}
+#guide p{color:#bac9db;line-height:1.85}
+.tour{display:grid;grid-template-columns:27% 1fr;gap:4%;margin:42px 0}
+#guide button{padding:0;text-align:left}
+#guide .modules button{display:block;width:100%;border-bottom:1px solid #354359;padding:.65em 0;font-size:clamp(16px,1.36vw,22px)}
+#guide button[aria-pressed=false]{color:#a4b2c7}
+#guide button[aria-pressed=true],#guide button:hover{color:white}
+.modules [aria-pressed=true]:after{content:'↗';float:right}
+#guide h3{margin:30px 0 12px;font:500 clamp(20px,1.63vw,30px)/1.5 var(--serif)}
+.enlarge{display:block;position:relative;cursor:zoom-in;width:100%}
+.enlarge span{position:absolute;right:0;bottom:0;background:#081326dc;padding:4px 10px;font-size:13px}
+.picks{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:14px;font-size:15px}
+.picks [aria-pressed=true]{border-bottom:1px solid}
+#guide dialog{background:#09162c;color:white;border:0;width:96vw;max-width:96vw;padding:12px}
+#guide dialog::backdrop{background:#010610df}
+#guide dialog div{overflow:auto;max-height:78vh}
+#guide dialog img{min-width:1160px}
+#guide dialog button{display:block;margin:0 0 10px auto}
+#example{border-block:1px solid #354359;padding:18px 0}
+#example>summary{cursor:pointer;font-size:18px}
+#example[open]>summary{margin-bottom:28px}
+@media(min-width:761px){.portrait{max-width:49vw;max-height:68.6vw}}
+@media(max-width:900px){.tour{grid-template-columns:1fr;gap:24px;margin:25px 0}.modules{display:flex;flex-wrap:wrap;gap:0 16px}#guide .modules button{width:auto;font-size:15px}.modules [aria-pressed=true]:after{content:none}#guide h3{margin:20px 0 6px}}
+@media(max-width:760px){
+#home .hero{min-height:0;padding:clamp(274px,85vw,420px) 0 54px}
+.hero video{width:100%;height:74%;object-position:65% center}
+.portrait{height:auto;width:min(82vw,410px);top:0;right:-4%;bottom:auto}
+#home .hero:after{background:linear-gradient(0deg,#050d1d 26%,transparent 85%),#09193244}
+#home .wrap{width:89%;text-shadow:0 2px 14px #050d1d}
+#home .hero:before{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#050d1d 29%,transparent 60%);z-index:1;pointer-events:none}
+#home .wrap,.motion{z-index:2}
+.skills{font-size:clamp(12px,3.58vw,18px);letter-spacing:0;margin-top:13px}
+.skills span+span:before{margin:0 .49em}
+.hero .actions{margin-top:30px}
+.hero .motion{left:4%;right:auto;top:14px}
+}
+#home .hero video{width:100%;object-position:center}
+.portrait{background:radial-gradient(ellipse 32% 28% at 50% 42%,#f4f5fa 42%,#ceb8ad 67%,#445163 96%,#354357 100%);mask-image:radial-gradient(ellipse 49% 51% at 50% 50%,black 71%,transparent 99%)}
+@media(min-width:761px){.portrait{right:3%}#home .hero:after{background:linear-gradient(90deg,#050d1df5,#050d1d91 40%,#111f3033 62%,#050d1d 97%),linear-gradient(0deg,#050d1d,transparent 39%)}}
+@media(max-width:760px){.portrait{width:min(72vw,375px);top:3%;right:0}#home .hero video{object-position:63% center}}
+.portrait{mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,black 85%,transparent 100%),linear-gradient(transparent 40%,black 66%,transparent 100%);mask-composite:add}
+.portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 66%,#050d1d 99%),linear-gradient(90deg,#050d1d,transparent 19% 81%,#050d1d);mask-image:linear-gradient(transparent 45%,black 78%)}
+.portrait{mask-image:linear-gradient(90deg,transparent,black 19% 81%,transparent),radial-gradient(ellipse 50% 50% at 50% 50%,black 85%,transparent 100%),linear-gradient(transparent 40%,black 66%,transparent 100%);mask-composite:intersect,add}

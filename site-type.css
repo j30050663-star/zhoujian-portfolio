@@ -1,0 +1,35 @@
+:root{
+ --site-title:"FZLanTingHeiS-EL-GB","方正兰亭纤黑简体","PingFang SC","Microsoft YaHei",sans-serif;
+ --site-text:"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+ --section-size:clamp(30px,3.45vw,60px);
+ --reading-size:clamp(16px,1.25vw,21px);
+ --caption-size:clamp(13px,.99vw,16px)
+}
+#about .origin{color:#bdccdc;margin:8px 0 0}
+@font-face{font-family:LocalName;src:local("FZSKBXKJW--GB1-0")}
+@font-face{font-family:LocalPlace;src:local("ChillJinshuSongGBKRegular")}
+#about.ink #who .cn{font:400 0.98em/1.15 LocalName,"Songti SC",serif;letter-spacing:.16em}
+#about.ink .origin{font:400 14px/1.5 LocalPlace,"PingFang SC",sans-serif;letter-spacing:.12em}
+@media(max-width:760px){#about.ink .origin{font-size:13px}}
+#home nav,body.original main{font-family:var(--site-text)}
+#projects .sample[data-font=b]{--display:var(--site-title);--support:var(--site-text);--read:var(--site-text)}
+main #journal h2,main #development h2,main #guide h2,main #film h2,main #contact h2{
+ font:400 var(--section-size)/1.35 var(--site-title);letter-spacing:.035em
+}
+main #development h2{padding:0;color:inherit}
+main #journal h3,main #development .assessment h3,main #guide h3,main #film h3,main #case :is(h2,h3){
+ font-family:var(--site-title);font-weight:400;letter-spacing:.02em;line-height:1.48
+}
+main #guide h3,main #film h3,main #journal .contents h3{font-size:clamp(18px,1.58vw,27px)}
+main #development .assessment h3,main #journal .edition>a h3{font-size:clamp(23px,2.35vw,42px)}
+main #projects .sample .journal p,main #journal .edition p,main #development .assessment p,main #guide p,main #film p{
+ font:400 var(--reading-size)/1.9 var(--site-text);letter-spacing:.015em
+}
+main #journal small,main #film small,main #projects .sample .journal figcaption,main #projects .sample .chapterline,main #projects .sample .chapterline time,main #guide .picks{
+ font:400 var(--caption-size)/1.6 var(--site-text);letter-spacing:.045em
+}
+@media(max-width:760px){
+ main #development .assessment h3{font-size:clamp(21px,6.6vw,28px)}
+ main #development .assessment p{font-size:clamp(14px,4vw,16px)}
+ main #guide h2{font-size:clamp(24px,7.5vw,30px)}
+}
